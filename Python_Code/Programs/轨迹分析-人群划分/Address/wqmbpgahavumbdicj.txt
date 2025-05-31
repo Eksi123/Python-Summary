@@ -1,0 +1,397 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "089dbdb8-235b-488f-bd20-7e3ea9d0c27a",
+    "result": {
+        "location": {
+            "lat": 43.787599,
+            "lng": 125.39184
+        },
+        "address": "吉林省长春市南关区福祉大路",
+        "formatted_addresses": {
+            "recommend": "南关区君盈·身份广场(福祉大路南)",
+            "rough": "南关区君盈·身份广场(福祉大路南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "福祉大路",
+            "street_number": "福祉大路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.787495,
+                    "lng": 125.383438
+                },
+                "_distance": 25.1,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "3857789",
+                "title": "生态东街/福祉大路(路口)",
+                "location": {
+                    "lat": 43.78757,
+                    "lng": 125.38794
+                },
+                "_distance": 307.6,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102100",
+                "title": "新立城镇",
+                "location": {
+                    "lat": 43.785896,
+                    "lng": 125.42333
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "16981692384663095250",
+                "title": "福祉大路",
+                "location": {
+                    "lat": 43.787495,
+                    "lng": 125.383438
+                },
+                "_distance": 25.1,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "425744789621003976",
+                "title": "君盈·身份广场",
+                "location": {
+                    "lat": 43.786954,
+                    "lng": 125.392251
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "75138e03-4c18-42ec-90e4-ca1ab974bad3",
+    "result": {
+        "location": {
+            "lat": 43.877075,
+            "lng": 125.328406
+        },
+        "address": "吉林省长春市南关区岳阳街348号",
+        "formatted_addresses": {
+            "recommend": "南关区岳阳街(吉林电力高层公寓)",
+            "rough": "南关区岳阳街(吉林电力高层公寓)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "岳阳街",
+            "street_number": "岳阳街348号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "business_area": {
+                "id": "1484231041745331",
+                "title": "岳阳街",
+                "location": {
+                    "lat": 43.871518,
+                    "lng": 125.328375
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "1484231041745331",
+                "title": "岳阳街",
+                "location": {
+                    "lat": 43.871518,
+                    "lng": 125.328375
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "4331376",
+                "title": "岳阳街/至善路(路口)",
+                "location": {
+                    "lat": 43.87661,
+                    "lng": 125.32848
+                },
+                "_distance": 46.5,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220102007",
+                "title": "曙光街道",
+                "location": {
+                    "lat": 43.874726,
+                    "lng": 125.331596
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "6565627311436020580490",
+                "title": "岳阳街348号",
+                "location": {
+                    "lat": 43.876957,
+                    "lng": 125.328459
+                },
+                "_distance": 13.8
+            },
+            "street": {
+                "id": "18005534748522284440",
+                "title": "岳阳街",
+                "location": {
+                    "lat": 43.872307,
+                    "lng": 125.32859
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "16384517092680667068",
+                "title": "吉林电力高层公寓",
+                "location": {
+                    "lat": 43.876963,
+                    "lng": 125.328744
+                },
+                "_distance": 8.8,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "cfd33dda-078e-4cc3-bfbd-cb733e57daeb",
+    "result": {
+        "location": {
+            "lat": 43.787599,
+            "lng": 125.39184
+        },
+        "address": "吉林省长春市南关区福祉大路",
+        "formatted_addresses": {
+            "recommend": "南关区君盈·身份广场(福祉大路南)",
+            "rough": "南关区君盈·身份广场(福祉大路南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "福祉大路",
+            "street_number": "福祉大路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.787495,
+                    "lng": 125.383438
+                },
+                "_distance": 25.1,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "3857789",
+                "title": "生态东街/福祉大路(路口)",
+                "location": {
+                    "lat": 43.78757,
+                    "lng": 125.38794
+                },
+                "_distance": 307.6,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102100",
+                "title": "新立城镇",
+                "location": {
+                    "lat": 43.785896,
+                    "lng": 125.42333
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "16981692384663095250",
+                "title": "福祉大路",
+                "location": {
+                    "lat": 43.787495,
+                    "lng": 125.383438
+                },
+                "_distance": 25.1,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "425744789621003976",
+                "title": "君盈·身份广场",
+                "location": {
+                    "lat": 43.786954,
+                    "lng": 125.392251
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "636644ad-507d-4356-a095-bce25f6c7a71",
+    "result": {
+        "location": {
+            "lat": 43.877075,
+            "lng": 125.328406
+        },
+        "address": "吉林省长春市南关区岳阳街348号",
+        "formatted_addresses": {
+            "recommend": "南关区岳阳街(吉林电力高层公寓)",
+            "rough": "南关区岳阳街(吉林电力高层公寓)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "岳阳街",
+            "street_number": "岳阳街348号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "business_area": {
+                "id": "1484231041745331",
+                "title": "岳阳街",
+                "location": {
+                    "lat": 43.871518,
+                    "lng": 125.328375
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "1484231041745331",
+                "title": "岳阳街",
+                "location": {
+                    "lat": 43.871518,
+                    "lng": 125.328375
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "4331376",
+                "title": "岳阳街/至善路(路口)",
+                "location": {
+                    "lat": 43.87661,
+                    "lng": 125.32848
+                },
+                "_distance": 46.5,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220102007",
+                "title": "曙光街道",
+                "location": {
+                    "lat": 43.874726,
+                    "lng": 125.331596
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "6565627311436020580490",
+                "title": "岳阳街348号",
+                "location": {
+                    "lat": 43.876957,
+                    "lng": 125.328459
+                },
+                "_distance": 13.8
+            },
+            "street": {
+                "id": "18005534748522284440",
+                "title": "岳阳街",
+                "location": {
+                    "lat": 43.872307,
+                    "lng": 125.32859
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "16384517092680667068",
+                "title": "吉林电力高层公寓",
+                "location": {
+                    "lat": 43.876963,
+                    "lng": 125.328744
+                },
+                "_distance": 8.8,
+                "_dir_desc": ""
+            }
+        }
+    }
+}

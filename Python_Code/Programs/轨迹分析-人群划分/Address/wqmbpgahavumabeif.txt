@@ -1,0 +1,1075 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "1afabc80-852f-400a-9df2-50078f9d7183",
+    "result": {
+        "location": {
+            "lat": 43.867612,
+            "lng": 125.245186
+        },
+        "address": "吉林省长春市绿园区四联大街646-696号",
+        "formatted_addresses": {
+            "recommend": "车城名仕家园(四联大街)",
+            "rough": "车城名仕家园(四联大街)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "四联大街",
+            "street_number": "四联大街646-696号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4469491",
+                "title": "四联大街/名仕B区环路(路口)",
+                "location": {
+                    "lat": 43.86767,
+                    "lng": 125.2461
+                },
+                "_distance": 68.1,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220106007",
+                "title": "东风街道",
+                "location": {
+                    "lat": 43.873113,
+                    "lng": 125.274342
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "65656190041835001054190",
+                "title": "四联大街646-696号",
+                "location": {
+                    "lat": 43.867662,
+                    "lng": 125.24517
+                },
+                "_distance": 5.7
+            },
+            "street": {
+                "id": "9499860780274764798",
+                "title": "四联大街",
+                "location": {
+                    "lat": 43.867729,
+                    "lng": 125.248039
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "11450041304975670035",
+                "title": "车城名仕家园",
+                "location": {
+                    "lat": 43.868564,
+                    "lng": 125.244097
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "476c0fcc-bd75-4a02-a666-6cc013c230ba",
+    "result": {
+        "location": {
+            "lat": 43.869688,
+            "lng": 125.243175
+        },
+        "address": "吉林省长春市绿园区西环城路",
+        "formatted_addresses": {
+            "recommend": "绿园区车城名仕家园(西环城路东150米)",
+            "rough": "绿园区车城名仕家园(西环城路东150米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "西环城路",
+            "street_number": "西环城路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.879614,
+                    "lng": 125.23942
+                },
+                "_distance": 139.9,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "4469642",
+                "title": "西环城路/四联大街(路口)",
+                "location": {
+                    "lat": 43.86765,
+                    "lng": 125.24175
+                },
+                "_distance": 248.2,
+                "_dir_desc": "东北"
+            },
+            "town": {
+                "id": "220106007",
+                "title": "东风街道",
+                "location": {
+                    "lat": 43.873113,
+                    "lng": 125.274342
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "10809034410979533858",
+                "title": "西环城路",
+                "location": {
+                    "lat": 43.879614,
+                    "lng": 125.23942
+                },
+                "_distance": 139.9,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "11450041304975670035",
+                "title": "车城名仕家园",
+                "location": {
+                    "lat": 43.868564,
+                    "lng": 125.244097
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "2d66a8d7-0e29-48ff-bcb6-d3d84736c72e",
+    "result": {
+        "location": {
+            "lat": 43.827861,
+            "lng": 125.263857
+        },
+        "address": "吉林省长春市朝阳区硅谷大街",
+        "formatted_addresses": {
+            "recommend": "朝阳区融创·上城3期(硅谷大街北200米)",
+            "rough": "朝阳区融创·上城3期(硅谷大街北200米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "硅谷大街",
+            "street_number": "硅谷大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.753986,
+                    "lng": 125.17746
+                },
+                "_distance": 199.7,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "3830523",
+                "title": "飞跃路/硅谷大街(路口)",
+                "location": {
+                    "lat": 43.82553,
+                    "lng": 125.26376
+                },
+                "_distance": 253.8,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220104011",
+                "title": "双德街道",
+                "location": {
+                    "lat": 43.831792,
+                    "lng": 125.283035
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "6535640433169225186",
+                "title": "硅谷大街",
+                "location": {
+                    "lat": 43.753986,
+                    "lng": 125.17746
+                },
+                "_distance": 199.7,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "149780906841744657",
+                "title": "融创·上城3期",
+                "location": {
+                    "lat": 43.828277,
+                    "lng": 125.262005
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "e8007d33-a06f-45fc-8d80-1c45029a43f1",
+    "result": {
+        "location": {
+            "lat": 43.815061,
+            "lng": 125.224991
+        },
+        "address": "吉林省长春市朝阳区达新路",
+        "formatted_addresses": {
+            "recommend": "朝阳区一汽奔腾轿车有限公司(达新路北100米)",
+            "rough": "朝阳区一汽奔腾轿车有限公司(达新路北100米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "达新路",
+            "street_number": "达新路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 91.3,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4059635",
+                "title": "光谷大街/达新路(路口)",
+                "location": {
+                    "lat": 43.81204,
+                    "lng": 125.22855
+                },
+                "_distance": 435.4,
+                "_dir_desc": "西北"
+            },
+            "town": {
+                "id": "220104012",
+                "title": "飞跃街道",
+                "location": {
+                    "lat": 43.810847,
+                    "lng": 125.243332
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9527600290186988430",
+                "title": "达新路",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 91.3,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "12991021118743395389",
+                "title": "一汽奔腾轿车有限公司",
+                "location": {
+                    "lat": 43.819416,
+                    "lng": 125.227297
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "ca1a8b56-34cb-4b3c-9ee2-0c31d6916051",
+    "result": {
+        "location": {
+            "lat": 43.815575,
+            "lng": 125.224702
+        },
+        "address": "吉林省长春市朝阳区达新路",
+        "formatted_addresses": {
+            "recommend": "朝阳区一汽奔腾轿车有限公司(达新路北100米)",
+            "rough": "朝阳区一汽奔腾轿车有限公司(达新路北100米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "达新路",
+            "street_number": "达新路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 123.9,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4059635",
+                "title": "光谷大街/达新路(路口)",
+                "location": {
+                    "lat": 43.81204,
+                    "lng": 125.22855
+                },
+                "_distance": 494.3,
+                "_dir_desc": "西北"
+            },
+            "town": {
+                "id": "220104012",
+                "title": "飞跃街道",
+                "location": {
+                    "lat": 43.810847,
+                    "lng": 125.243332
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9527600290186988430",
+                "title": "达新路",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 123.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "12991021118743395389",
+                "title": "一汽奔腾轿车有限公司",
+                "location": {
+                    "lat": 43.819416,
+                    "lng": 125.227297
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "c77696cf-8c2a-4a29-b77c-5db538220f44",
+    "result": {
+        "location": {
+            "lat": 43.836852,
+            "lng": 125.268527
+        },
+        "address": "吉林省长春市朝阳区繁荣路4766号",
+        "formatted_addresses": {
+            "recommend": "朝阳区保利罗兰香谷(繁荣路)",
+            "rough": "朝阳区保利罗兰香谷(繁荣路)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "繁荣路",
+            "street_number": "繁荣路4766号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4355920",
+                "title": "电台街/繁荣路(路口)",
+                "location": {
+                    "lat": 43.8386,
+                    "lng": 125.27176
+                },
+                "_distance": 318.5,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220104011",
+                "title": "双德街道",
+                "location": {
+                    "lat": 43.831792,
+                    "lng": 125.283035
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "6565627043632494040040",
+                "title": "繁荣路4766号",
+                "location": {
+                    "lat": 43.83656,
+                    "lng": 125.26829
+                },
+                "_distance": 37.7,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "17096357149750561461",
+                "title": "繁荣路",
+                "location": {
+                    "lat": 43.839779,
+                    "lng": 125.300995
+                },
+                "_distance": 4.1
+            },
+            "landmark_l2": {
+                "id": "455894617348418402",
+                "title": "保利罗兰香谷",
+                "location": {
+                    "lat": 43.83374,
+                    "lng": 125.27109
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "179e752e-7d28-404d-8d58-97b5a7f5362a",
+    "result": {
+        "location": {
+            "lat": 43.867612,
+            "lng": 125.245186
+        },
+        "address": "吉林省长春市绿园区四联大街646-696号",
+        "formatted_addresses": {
+            "recommend": "车城名仕家园(四联大街)",
+            "rough": "车城名仕家园(四联大街)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "四联大街",
+            "street_number": "四联大街646-696号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4469491",
+                "title": "四联大街/名仕B区环路(路口)",
+                "location": {
+                    "lat": 43.86767,
+                    "lng": 125.2461
+                },
+                "_distance": 68.1,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220106007",
+                "title": "东风街道",
+                "location": {
+                    "lat": 43.873113,
+                    "lng": 125.274342
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "65656190041835001054190",
+                "title": "四联大街646-696号",
+                "location": {
+                    "lat": 43.867662,
+                    "lng": 125.24517
+                },
+                "_distance": 5.7
+            },
+            "street": {
+                "id": "9499860780274764798",
+                "title": "四联大街",
+                "location": {
+                    "lat": 43.867729,
+                    "lng": 125.248039
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "11450041304975670035",
+                "title": "车城名仕家园",
+                "location": {
+                    "lat": 43.868564,
+                    "lng": 125.244097
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "b1637e17-a711-495b-8b61-b092279dcf59",
+    "result": {
+        "location": {
+            "lat": 43.869688,
+            "lng": 125.243175
+        },
+        "address": "吉林省长春市绿园区西环城路",
+        "formatted_addresses": {
+            "recommend": "绿园区车城名仕家园(西环城路东150米)",
+            "rough": "绿园区车城名仕家园(西环城路东150米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "西环城路",
+            "street_number": "西环城路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.879614,
+                    "lng": 125.23942
+                },
+                "_distance": 139.9,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "4469642",
+                "title": "西环城路/四联大街(路口)",
+                "location": {
+                    "lat": 43.86765,
+                    "lng": 125.24175
+                },
+                "_distance": 248.2,
+                "_dir_desc": "东北"
+            },
+            "town": {
+                "id": "220106007",
+                "title": "东风街道",
+                "location": {
+                    "lat": 43.873113,
+                    "lng": 125.274342
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "10809034410979533858",
+                "title": "西环城路",
+                "location": {
+                    "lat": 43.879614,
+                    "lng": 125.23942
+                },
+                "_distance": 139.9,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "11450041304975670035",
+                "title": "车城名仕家园",
+                "location": {
+                    "lat": 43.868564,
+                    "lng": 125.244097
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "f6e97981-bb31-4824-b4c9-993ddf611e8d",
+    "result": {
+        "location": {
+            "lat": 43.827861,
+            "lng": 125.263857
+        },
+        "address": "吉林省长春市朝阳区硅谷大街",
+        "formatted_addresses": {
+            "recommend": "朝阳区融创·上城3期(硅谷大街北200米)",
+            "rough": "朝阳区融创·上城3期(硅谷大街北200米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "硅谷大街",
+            "street_number": "硅谷大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.753986,
+                    "lng": 125.17746
+                },
+                "_distance": 199.7,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "3830523",
+                "title": "飞跃路/硅谷大街(路口)",
+                "location": {
+                    "lat": 43.82553,
+                    "lng": 125.26376
+                },
+                "_distance": 253.8,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220104011",
+                "title": "双德街道",
+                "location": {
+                    "lat": 43.831792,
+                    "lng": 125.283035
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "6535640433169225186",
+                "title": "硅谷大街",
+                "location": {
+                    "lat": 43.753986,
+                    "lng": 125.17746
+                },
+                "_distance": 199.7,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "149780906841744657",
+                "title": "融创·上城3期",
+                "location": {
+                    "lat": 43.828277,
+                    "lng": 125.262005
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "3eec24e0-1c43-4b29-8e6a-5bf674f4690e",
+    "result": {
+        "location": {
+            "lat": 43.815061,
+            "lng": 125.224991
+        },
+        "address": "吉林省长春市朝阳区达新路",
+        "formatted_addresses": {
+            "recommend": "朝阳区一汽奔腾轿车有限公司(达新路北100米)",
+            "rough": "朝阳区一汽奔腾轿车有限公司(达新路北100米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "达新路",
+            "street_number": "达新路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 91.3,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4059635",
+                "title": "光谷大街/达新路(路口)",
+                "location": {
+                    "lat": 43.81204,
+                    "lng": 125.22855
+                },
+                "_distance": 435.4,
+                "_dir_desc": "西北"
+            },
+            "town": {
+                "id": "220104012",
+                "title": "飞跃街道",
+                "location": {
+                    "lat": 43.810847,
+                    "lng": 125.243332
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9527600290186988430",
+                "title": "达新路",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 91.3,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "12991021118743395389",
+                "title": "一汽奔腾轿车有限公司",
+                "location": {
+                    "lat": 43.819416,
+                    "lng": 125.227297
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "e217b86d-ae3a-456d-b2ce-a70ba5f8ef57",
+    "result": {
+        "location": {
+            "lat": 43.815575,
+            "lng": 125.224702
+        },
+        "address": "吉林省长春市朝阳区达新路",
+        "formatted_addresses": {
+            "recommend": "朝阳区一汽奔腾轿车有限公司(达新路北100米)",
+            "rough": "朝阳区一汽奔腾轿车有限公司(达新路北100米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "达新路",
+            "street_number": "达新路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 123.9,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4059635",
+                "title": "光谷大街/达新路(路口)",
+                "location": {
+                    "lat": 43.81204,
+                    "lng": 125.22855
+                },
+                "_distance": 494.3,
+                "_dir_desc": "西北"
+            },
+            "town": {
+                "id": "220104012",
+                "title": "飞跃街道",
+                "location": {
+                    "lat": 43.810847,
+                    "lng": 125.243332
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9527600290186988430",
+                "title": "达新路",
+                "location": {
+                    "lat": 43.81226,
+                    "lng": 125.228157
+                },
+                "_distance": 123.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "12991021118743395389",
+                "title": "一汽奔腾轿车有限公司",
+                "location": {
+                    "lat": 43.819416,
+                    "lng": 125.227297
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "2bfdfae3-b5fd-43e1-a88f-c51219e32253",
+    "result": {
+        "location": {
+            "lat": 43.836852,
+            "lng": 125.268527
+        },
+        "address": "吉林省长春市朝阳区繁荣路4766号",
+        "formatted_addresses": {
+            "recommend": "朝阳区保利罗兰香谷(繁荣路)",
+            "rough": "朝阳区保利罗兰香谷(繁荣路)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "繁荣路",
+            "street_number": "繁荣路4766号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4355920",
+                "title": "电台街/繁荣路(路口)",
+                "location": {
+                    "lat": 43.8386,
+                    "lng": 125.27176
+                },
+                "_distance": 318.5,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220104011",
+                "title": "双德街道",
+                "location": {
+                    "lat": 43.831792,
+                    "lng": 125.283035
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "6565627043632494040040",
+                "title": "繁荣路4766号",
+                "location": {
+                    "lat": 43.83656,
+                    "lng": 125.26829
+                },
+                "_distance": 37.7,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "17096357149750561461",
+                "title": "繁荣路",
+                "location": {
+                    "lat": 43.839779,
+                    "lng": 125.300995
+                },
+                "_distance": 4.1
+            },
+            "landmark_l2": {
+                "id": "455894617348418402",
+                "title": "保利罗兰香谷",
+                "location": {
+                    "lat": 43.83374,
+                    "lng": 125.27109
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}

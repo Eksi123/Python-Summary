@@ -1,0 +1,475 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "7e1c69d0-a71c-44b9-94f4-2b1f96898a4d",
+    "result": {
+        "location": {
+            "lat": 43.782032,
+            "lng": 125.362311
+        },
+        "address": "吉林省长春市南关区",
+        "formatted_addresses": {
+            "recommend": "南关区兰溪学府东100米",
+            "rough": "南关区兰溪学府东100米"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "",
+            "street_number": ""
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "landmark_l2": {
+                "id": "16851925893658012468",
+                "title": "兰溪学府",
+                "location": {
+                    "lat": 43.781844,
+                    "lng": 125.361173
+                },
+                "_distance": 93.7,
+                "_dir_desc": "东"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "297f62d9-f757-47ac-9171-411f1baff775",
+    "result": {
+        "location": {
+            "lat": 43.82072,
+            "lng": 125.314329
+        },
+        "address": "吉林省长春市南关区顺通街",
+        "formatted_addresses": {
+            "recommend": "红晟陶然庭苑(顺通街)",
+            "rough": "红晟陶然庭苑(顺通街)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "顺通街",
+            "street_number": "顺通街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817871,
+                    "lng": 125.312401
+                },
+                "_distance": 0
+            },
+            "crossroad": {
+                "id": "3845727",
+                "title": "东蔚山路/幸福街(路口)",
+                "location": {
+                    "lat": 43.82398,
+                    "lng": 125.31236
+                },
+                "_distance": 389.9,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "2038162525087467914",
+                "title": "顺通街",
+                "location": {
+                    "lat": 43.817871,
+                    "lng": 125.312401
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "13088638368713964439",
+                "title": "红晟陶然庭苑",
+                "location": {
+                    "lat": 43.821078,
+                    "lng": 125.312227
+                },
+                "_distance": 8.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "5e3155cf-f448-442d-b5a9-989008fb5bd4",
+    "result": {
+        "location": {
+            "lat": 41.945929,
+            "lng": 126.439276
+        },
+        "address": "吉林省白山市浑江区浑江大街45-5号",
+        "formatted_addresses": {
+            "recommend": "浑江区白山ET主题宾馆(浑江大街南)",
+            "rough": "浑江区白山ET主题宾馆(浑江大街南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "白山市",
+            "district": "浑江区",
+            "street": "浑江大街",
+            "street_number": "浑江大街45-5号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220602",
+            "phone_area_code": "0439",
+            "city_code": "156220600",
+            "name": "中国,吉林省,白山市,浑江区",
+            "location": {
+                "lat": 41.945256,
+                "lng": 126.415887
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "白山市",
+            "district": "浑江区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4032783",
+                "title": "浑江大街/惠民西二胡同(路口)",
+                "location": {
+                    "lat": 41.9464,
+                    "lng": 126.43783
+                },
+                "_distance": 125,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "220602005",
+                "title": "河口街道",
+                "location": {
+                    "lat": 41.959691,
+                    "lng": 126.461587
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626673663640550423680",
+                "title": "浑江大街45-5号",
+                "location": {
+                    "lat": 41.94587,
+                    "lng": 126.43941
+                },
+                "_distance": 12.9
+            },
+            "street": {
+                "id": "6818646625496818653",
+                "title": "浑江大街",
+                "location": {
+                    "lat": 41.937828,
+                    "lng": 126.421158
+                },
+                "_distance": 98.8,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "6624615524534607166",
+                "title": "白山ET主题宾馆",
+                "location": {
+                    "lat": 41.946315,
+                    "lng": 126.439406
+                },
+                "_distance": 12.9,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "1cfb37ac-b0e3-468a-a036-904b53f7ea8d",
+    "result": {
+        "location": {
+            "lat": 43.782032,
+            "lng": 125.362311
+        },
+        "address": "吉林省长春市南关区",
+        "formatted_addresses": {
+            "recommend": "南关区兰溪学府东100米",
+            "rough": "南关区兰溪学府东100米"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "",
+            "street_number": ""
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "landmark_l2": {
+                "id": "16851925893658012468",
+                "title": "兰溪学府",
+                "location": {
+                    "lat": 43.781844,
+                    "lng": 125.361173
+                },
+                "_distance": 93.7,
+                "_dir_desc": "东"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "85c1c486-1ef9-422c-843d-9fc501ef8898",
+    "result": {
+        "location": {
+            "lat": 43.82072,
+            "lng": 125.314329
+        },
+        "address": "吉林省长春市南关区顺通街",
+        "formatted_addresses": {
+            "recommend": "红晟陶然庭苑(顺通街)",
+            "rough": "红晟陶然庭苑(顺通街)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "顺通街",
+            "street_number": "顺通街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817871,
+                    "lng": 125.312401
+                },
+                "_distance": 0
+            },
+            "crossroad": {
+                "id": "3845727",
+                "title": "东蔚山路/幸福街(路口)",
+                "location": {
+                    "lat": 43.82398,
+                    "lng": 125.31236
+                },
+                "_distance": 389.9,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "2038162525087467914",
+                "title": "顺通街",
+                "location": {
+                    "lat": 43.817871,
+                    "lng": 125.312401
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "13088638368713964439",
+                "title": "红晟陶然庭苑",
+                "location": {
+                    "lat": 43.821078,
+                    "lng": 125.312227
+                },
+                "_distance": 8.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "f2dcc9de-60d2-460f-929c-ac80c8e544c4",
+    "result": {
+        "location": {
+            "lat": 41.945929,
+            "lng": 126.439276
+        },
+        "address": "吉林省白山市浑江区浑江大街45-5号",
+        "formatted_addresses": {
+            "recommend": "浑江区白山ET主题宾馆(浑江大街南)",
+            "rough": "浑江区白山ET主题宾馆(浑江大街南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "白山市",
+            "district": "浑江区",
+            "street": "浑江大街",
+            "street_number": "浑江大街45-5号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220602",
+            "phone_area_code": "0439",
+            "city_code": "156220600",
+            "name": "中国,吉林省,白山市,浑江区",
+            "location": {
+                "lat": 41.945256,
+                "lng": 126.415887
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "白山市",
+            "district": "浑江区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4032783",
+                "title": "浑江大街/惠民西二胡同(路口)",
+                "location": {
+                    "lat": 41.9464,
+                    "lng": 126.43783
+                },
+                "_distance": 125,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "220602005",
+                "title": "河口街道",
+                "location": {
+                    "lat": 41.959691,
+                    "lng": 126.461587
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626673663640550423680",
+                "title": "浑江大街45-5号",
+                "location": {
+                    "lat": 41.94587,
+                    "lng": 126.43941
+                },
+                "_distance": 12.9
+            },
+            "street": {
+                "id": "6818646625496818653",
+                "title": "浑江大街",
+                "location": {
+                    "lat": 41.937828,
+                    "lng": 126.421158
+                },
+                "_distance": 98.8,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "6624615524534607166",
+                "title": "白山ET主题宾馆",
+                "location": {
+                    "lat": 41.946315,
+                    "lng": 126.439406
+                },
+                "_distance": 12.9,
+                "_dir_desc": ""
+            }
+        }
+    }
+}

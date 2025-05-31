@@ -1,0 +1,697 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "c154cc6a-7601-43da-9061-8a4a09a1db70",
+    "result": {
+        "location": {
+            "lat": 42.893718,
+            "lng": 125.134753
+        },
+        "address": "吉林省辽源市龙山区滨河南路",
+        "formatted_addresses": {
+            "recommend": "龙山区星河万源·蓝湾(滨河南路)",
+            "rough": "龙山区星河万源·蓝湾(滨河南路)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区",
+            "street": "滨河南路",
+            "street_number": "滨河南路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220402",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,龙山区",
+            "location": {
+                "lat": 42.902194,
+                "lng": 125.13703
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.895172,
+                    "lng": 125.132355
+                },
+                "_distance": 3.9
+            },
+            "town": {
+                "id": "220402008",
+                "title": "向阳街道",
+                "location": {
+                    "lat": 42.885726,
+                    "lng": 125.13821
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "3800997533623724032",
+                "title": "滨河南路",
+                "location": {
+                    "lat": 42.895172,
+                    "lng": 125.132355
+                },
+                "_distance": 3.9
+            },
+            "landmark_l2": {
+                "id": "12386306119392557197",
+                "title": "星河万源·蓝湾",
+                "location": {
+                    "lat": 42.892391,
+                    "lng": 125.134361
+                },
+                "_distance": 1.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "07e2d408-d8b5-45f6-86b9-f0c804788791",
+    "result": {
+        "location": {
+            "lat": 42.891674,
+            "lng": 125.148383
+        },
+        "address": "吉林省辽源市龙山区滨河东路",
+        "formatted_addresses": {
+            "recommend": "龙山区塞纳阳光小区(滨河东路南)",
+            "rough": "龙山区塞纳阳光小区(滨河东路南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区",
+            "street": "滨河东路",
+            "street_number": "滨河东路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220402",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,龙山区",
+            "location": {
+                "lat": 42.902194,
+                "lng": 125.13703
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.88945,
+                    "lng": 125.147064
+                },
+                "_distance": 36.6,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "4142427",
+                "title": "辽河大路/龙山大街(路口)",
+                "location": {
+                    "lat": 42.89432,
+                    "lng": 125.1517
+                },
+                "_distance": 393.9,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220402200",
+                "title": "工农乡",
+                "location": {
+                    "lat": 42.885258,
+                    "lng": 125.164899
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "15132397725391890290",
+                "title": "滨河东路",
+                "location": {
+                    "lat": 42.88945,
+                    "lng": 125.147064
+                },
+                "_distance": 36.6,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "12322728061083554431",
+                "title": "塞纳阳光小区",
+                "location": {
+                    "lat": 42.89016,
+                    "lng": 125.149044
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "2f58d557-2932-480e-aa39-601f380d5e3a",
+    "result": {
+        "location": {
+            "lat": 42.925248,
+            "lng": 125.001814
+        },
+        "address": "吉林省辽源市东辽县东交大街",
+        "formatted_addresses": {
+            "recommend": "东辽县嘉福小区1期(白泉站东南)",
+            "rough": "东辽县嘉福小区1期(白泉站东南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县",
+            "street": "东交大街",
+            "street_number": "东交大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220422",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,东辽县",
+            "location": {
+                "lat": 42.925639,
+                "lng": 124.99101
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.919178,
+                    "lng": 125.022301
+                },
+                "_distance": 43.6,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4198417",
+                "title": "东交大街/站前路(路口)",
+                "location": {
+                    "lat": 42.92548,
+                    "lng": 124.99993
+                },
+                "_distance": 150.1,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220422100",
+                "title": "白泉镇",
+                "location": {
+                    "lat": 42.921021,
+                    "lng": 125.014438
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "16133157686857010542",
+                "title": "东交大街",
+                "location": {
+                    "lat": 42.919178,
+                    "lng": 125.022301
+                },
+                "_distance": 43.6,
+                "_dir_desc": "北"
+            },
+            "landmark_l1": {
+                "id": "20651031593451502",
+                "title": "白泉站",
+                "location": {
+                    "lat": 42.926175,
+                    "lng": 125.001383
+                },
+                "_distance": 71.2,
+                "_dir_desc": "东南"
+            },
+            "landmark_l2": {
+                "id": "15246099009662324945",
+                "title": "嘉福小区1期",
+                "location": {
+                    "lat": 42.925417,
+                    "lng": 125.001919
+                },
+                "_distance": 20.7,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "05f9f2b7-5910-4921-8c06-869a5a437e4b",
+    "result": {
+        "location": {
+            "lat": 42.972417,
+            "lng": 124.872301
+        },
+        "address": "吉林省辽源市东辽县站前街",
+        "formatted_addresses": {
+            "recommend": "东辽县泉太客运站(平岗桥东北)",
+            "rough": "东辽县泉太客运站(平岗桥东北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县",
+            "street": "站前街",
+            "street_number": "站前街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220422",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,东辽县",
+            "location": {
+                "lat": 42.925639,
+                "lng": 124.99101
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.974472,
+                    "lng": 124.874039
+                },
+                "_distance": 68.4,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220422104",
+                "title": "泉太镇",
+                "location": {
+                    "lat": 42.974931,
+                    "lng": 124.875163
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "17832754694692889595",
+                "title": "站前街",
+                "location": {
+                    "lat": 42.974472,
+                    "lng": 124.874039
+                },
+                "_distance": 68.4,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "13838480864801945953",
+                "title": "泉太客运站",
+                "location": {
+                    "lat": 42.972629,
+                    "lng": 124.872063
+                },
+                "_distance": 11.6,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "cf4c658b-1469-445a-b437-de884d8203c9",
+    "result": {
+        "location": {
+            "lat": 42.893718,
+            "lng": 125.134753
+        },
+        "address": "吉林省辽源市龙山区滨河南路",
+        "formatted_addresses": {
+            "recommend": "龙山区星河万源·蓝湾(滨河南路)",
+            "rough": "龙山区星河万源·蓝湾(滨河南路)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区",
+            "street": "滨河南路",
+            "street_number": "滨河南路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220402",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,龙山区",
+            "location": {
+                "lat": 42.902194,
+                "lng": 125.13703
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.895172,
+                    "lng": 125.132355
+                },
+                "_distance": 3.9
+            },
+            "town": {
+                "id": "220402008",
+                "title": "向阳街道",
+                "location": {
+                    "lat": 42.885726,
+                    "lng": 125.13821
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "3800997533623724032",
+                "title": "滨河南路",
+                "location": {
+                    "lat": 42.895172,
+                    "lng": 125.132355
+                },
+                "_distance": 3.9
+            },
+            "landmark_l2": {
+                "id": "12386306119392557197",
+                "title": "星河万源·蓝湾",
+                "location": {
+                    "lat": 42.892391,
+                    "lng": 125.134361
+                },
+                "_distance": 1.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "d3bc9190-d7b9-42ad-9b90-75f434676882",
+    "result": {
+        "location": {
+            "lat": 42.891674,
+            "lng": 125.148383
+        },
+        "address": "吉林省辽源市龙山区滨河东路",
+        "formatted_addresses": {
+            "recommend": "龙山区塞纳阳光小区(滨河东路南)",
+            "rough": "龙山区塞纳阳光小区(滨河东路南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区",
+            "street": "滨河东路",
+            "street_number": "滨河东路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220402",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,龙山区",
+            "location": {
+                "lat": 42.902194,
+                "lng": 125.13703
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "龙山区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.88945,
+                    "lng": 125.147064
+                },
+                "_distance": 36.6,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "4142427",
+                "title": "辽河大路/龙山大街(路口)",
+                "location": {
+                    "lat": 42.89432,
+                    "lng": 125.1517
+                },
+                "_distance": 393.9,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220402200",
+                "title": "工农乡",
+                "location": {
+                    "lat": 42.885258,
+                    "lng": 125.164899
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "15132397725391890290",
+                "title": "滨河东路",
+                "location": {
+                    "lat": 42.88945,
+                    "lng": 125.147064
+                },
+                "_distance": 36.6,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "12322728061083554431",
+                "title": "塞纳阳光小区",
+                "location": {
+                    "lat": 42.89016,
+                    "lng": 125.149044
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "b8fed40c-bcea-42e2-8ef2-d13c722a8c8d",
+    "result": {
+        "location": {
+            "lat": 42.925248,
+            "lng": 125.001814
+        },
+        "address": "吉林省辽源市东辽县东交大街",
+        "formatted_addresses": {
+            "recommend": "东辽县嘉福小区1期(白泉站东南)",
+            "rough": "东辽县嘉福小区1期(白泉站东南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县",
+            "street": "东交大街",
+            "street_number": "东交大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220422",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,东辽县",
+            "location": {
+                "lat": 42.925639,
+                "lng": 124.99101
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.919178,
+                    "lng": 125.022301
+                },
+                "_distance": 43.6,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4198417",
+                "title": "东交大街/站前路(路口)",
+                "location": {
+                    "lat": 42.92548,
+                    "lng": 124.99993
+                },
+                "_distance": 150.1,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220422100",
+                "title": "白泉镇",
+                "location": {
+                    "lat": 42.921021,
+                    "lng": 125.014438
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "16133157686857010542",
+                "title": "东交大街",
+                "location": {
+                    "lat": 42.919178,
+                    "lng": 125.022301
+                },
+                "_distance": 43.6,
+                "_dir_desc": "北"
+            },
+            "landmark_l1": {
+                "id": "20651031593451502",
+                "title": "白泉站",
+                "location": {
+                    "lat": 42.926175,
+                    "lng": 125.001383
+                },
+                "_distance": 71.2,
+                "_dir_desc": "东南"
+            },
+            "landmark_l2": {
+                "id": "15246099009662324945",
+                "title": "嘉福小区1期",
+                "location": {
+                    "lat": 42.925417,
+                    "lng": 125.001919
+                },
+                "_distance": 20.7,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "24bf9955-b927-47fd-a2a9-b11bd6ccb41c",
+    "result": {
+        "location": {
+            "lat": 42.972417,
+            "lng": 124.872301
+        },
+        "address": "吉林省辽源市东辽县站前街",
+        "formatted_addresses": {
+            "recommend": "东辽县泉太客运站(平岗桥东北)",
+            "rough": "东辽县泉太客运站(平岗桥东北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县",
+            "street": "站前街",
+            "street_number": "站前街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220422",
+            "phone_area_code": "0437",
+            "city_code": "156220400",
+            "name": "中国,吉林省,辽源市,东辽县",
+            "location": {
+                "lat": 42.925639,
+                "lng": 124.99101
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "辽源市",
+            "district": "东辽县"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 42.974472,
+                    "lng": 124.874039
+                },
+                "_distance": 68.4,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220422104",
+                "title": "泉太镇",
+                "location": {
+                    "lat": 42.974931,
+                    "lng": 124.875163
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "17832754694692889595",
+                "title": "站前街",
+                "location": {
+                    "lat": 42.974472,
+                    "lng": 124.874039
+                },
+                "_distance": 68.4,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "13838480864801945953",
+                "title": "泉太客运站",
+                "location": {
+                    "lat": 42.972629,
+                    "lng": 124.872063
+                },
+                "_distance": 11.6,
+                "_dir_desc": ""
+            }
+        }
+    }
+}

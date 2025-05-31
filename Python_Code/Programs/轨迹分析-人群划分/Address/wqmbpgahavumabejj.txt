@@ -1,0 +1,701 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "e6c1a732-09e7-4221-9d0c-fc95fa6c12f1",
+    "result": {
+        "location": {
+            "lat": 43.832911,
+            "lng": 125.161628
+        },
+        "address": "吉林省长春市绿园区东风大街",
+        "formatted_addresses": {
+            "recommend": "绿园区中国一汽NBD总部(东风大街北200米)",
+            "rough": "绿园区中国一汽NBD总部(东风大街北200米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "东风大街",
+            "street_number": "东风大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.827957,
+                    "lng": 125.164047
+                },
+                "_distance": 169.4,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4092144",
+                "title": "大众街/东风大街(路口)",
+                "location": {
+                    "lat": 43.83059,
+                    "lng": 125.16113
+                },
+                "_distance": 255.7,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220106170",
+                "title": "长春汽车产业开发区",
+                "location": {
+                    "lat": 43.826296,
+                    "lng": 125.205725
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "325048544400152681",
+                "title": "东风大街",
+                "location": {
+                    "lat": 43.846497,
+                    "lng": 125.222824
+                },
+                "_distance": 227.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "4322723667125778900",
+                "title": "中国一汽NBD总部",
+                "location": {
+                    "lat": 43.834389,
+                    "lng": 125.164325
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "a2f5c42e-2c3e-4c89-96b8-724129013809",
+    "result": {
+        "location": {
+            "lat": 43.879765,
+            "lng": 125.219413
+        },
+        "address": "吉林省长春市绿园区南阳路",
+        "formatted_addresses": {
+            "recommend": "绿园区万科城市之光(南阳路北400米)",
+            "rough": "绿园区万科城市之光(南阳路北400米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "南阳路",
+            "street_number": "南阳路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 362.9,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220106101",
+                "title": "西新镇",
+                "location": {
+                    "lat": 43.895607,
+                    "lng": 125.137639
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "1055418462445380907",
+                "title": "南阳路",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 362.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "9450086224924678358",
+                "title": "万科城市之光",
+                "location": {
+                    "lat": 43.881008,
+                    "lng": 125.219343
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "b9ded50b-5e6d-4780-8f8c-ad04177a378e",
+    "result": {
+        "location": {
+            "lat": 43.848595,
+            "lng": 125.261096
+        },
+        "address": "吉林省长春市朝阳区电台街",
+        "formatted_addresses": {
+            "recommend": "朝阳区金坐标(电台街南)",
+            "rough": "朝阳区金坐标(电台街南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "电台街",
+            "street_number": "电台街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.841557,
+                    "lng": 125.269135
+                },
+                "_distance": 82.9,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "4340494",
+                "title": "电台街/南湖大路(路口)",
+                "location": {
+                    "lat": 43.8503,
+                    "lng": 125.26089
+                },
+                "_distance": 184.8,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220104011",
+                "title": "双德街道",
+                "location": {
+                    "lat": 43.831792,
+                    "lng": 125.283035
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9111702126780050515",
+                "title": "电台街",
+                "location": {
+                    "lat": 43.841557,
+                    "lng": 125.269135
+                },
+                "_distance": 82.9,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "10891408100663877766",
+                "title": "金坐标",
+                "location": {
+                    "lat": 43.848932,
+                    "lng": 125.261042
+                },
+                "_distance": 1.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "b54c458b-c101-48cc-8d14-90ab769ee79c",
+    "result": {
+        "location": {
+            "lat": 43.880107,
+            "lng": 125.216308
+        },
+        "address": "吉林省长春市绿园区南阳路",
+        "formatted_addresses": {
+            "recommend": "绿园区万科城市之光(南阳路北400米)",
+            "rough": "绿园区万科城市之光(南阳路北400米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "南阳路",
+            "street_number": "南阳路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 386.2,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220106101",
+                "title": "西新镇",
+                "location": {
+                    "lat": 43.895607,
+                    "lng": 125.137639
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "7002313064629561128",
+                "title": "兴隆水库",
+                "location": {
+                    "lat": 43.88006,
+                    "lng": 125.21218
+                },
+                "_distance": 330.9,
+                "_dir_desc": "东"
+            },
+            "street": {
+                "id": "1055418462445380907",
+                "title": "南阳路",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 386.2,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "9450086224924678358",
+                "title": "万科城市之光",
+                "location": {
+                    "lat": 43.881008,
+                    "lng": 125.219343
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "3ab40045-93a3-4302-9627-f0f59eea43aa",
+    "result": {
+        "location": {
+            "lat": 43.832911,
+            "lng": 125.161628
+        },
+        "address": "吉林省长春市绿园区东风大街",
+        "formatted_addresses": {
+            "recommend": "绿园区中国一汽NBD总部(东风大街北200米)",
+            "rough": "绿园区中国一汽NBD总部(东风大街北200米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "东风大街",
+            "street_number": "东风大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.827957,
+                    "lng": 125.164047
+                },
+                "_distance": 169.4,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "4092144",
+                "title": "大众街/东风大街(路口)",
+                "location": {
+                    "lat": 43.83059,
+                    "lng": 125.16113
+                },
+                "_distance": 255.7,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220106170",
+                "title": "长春汽车产业开发区",
+                "location": {
+                    "lat": 43.826296,
+                    "lng": 125.205725
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "325048544400152681",
+                "title": "东风大街",
+                "location": {
+                    "lat": 43.846497,
+                    "lng": 125.222824
+                },
+                "_distance": 227.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "4322723667125778900",
+                "title": "中国一汽NBD总部",
+                "location": {
+                    "lat": 43.834389,
+                    "lng": 125.164325
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "a2812340-0169-454d-a8ed-f8e6e840b2a9",
+    "result": {
+        "location": {
+            "lat": 43.879765,
+            "lng": 125.219413
+        },
+        "address": "吉林省长春市绿园区南阳路",
+        "formatted_addresses": {
+            "recommend": "绿园区万科城市之光(南阳路北400米)",
+            "rough": "绿园区万科城市之光(南阳路北400米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "南阳路",
+            "street_number": "南阳路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 362.9,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220106101",
+                "title": "西新镇",
+                "location": {
+                    "lat": 43.895607,
+                    "lng": 125.137639
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "1055418462445380907",
+                "title": "南阳路",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 362.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "9450086224924678358",
+                "title": "万科城市之光",
+                "location": {
+                    "lat": 43.881008,
+                    "lng": 125.219343
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "d3222ec3-513d-40ce-b633-268e188c9d34",
+    "result": {
+        "location": {
+            "lat": 43.848595,
+            "lng": 125.261096
+        },
+        "address": "吉林省长春市朝阳区电台街",
+        "formatted_addresses": {
+            "recommend": "朝阳区金坐标(电台街南)",
+            "rough": "朝阳区金坐标(电台街南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "电台街",
+            "street_number": "电台街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.841557,
+                    "lng": 125.269135
+                },
+                "_distance": 82.9,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "4340494",
+                "title": "电台街/南湖大路(路口)",
+                "location": {
+                    "lat": 43.8503,
+                    "lng": 125.26089
+                },
+                "_distance": 184.8,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220104011",
+                "title": "双德街道",
+                "location": {
+                    "lat": 43.831792,
+                    "lng": 125.283035
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9111702126780050515",
+                "title": "电台街",
+                "location": {
+                    "lat": 43.841557,
+                    "lng": 125.269135
+                },
+                "_distance": 82.9,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "10891408100663877766",
+                "title": "金坐标",
+                "location": {
+                    "lat": 43.848932,
+                    "lng": 125.261042
+                },
+                "_distance": 1.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "d223c419-8128-4b3d-a1a8-768de6c063ef",
+    "result": {
+        "location": {
+            "lat": 43.880107,
+            "lng": 125.216308
+        },
+        "address": "吉林省长春市绿园区南阳路",
+        "formatted_addresses": {
+            "recommend": "绿园区万科城市之光(南阳路北400米)",
+            "rough": "绿园区万科城市之光(南阳路北400米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "南阳路",
+            "street_number": "南阳路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 386.2,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220106101",
+                "title": "西新镇",
+                "location": {
+                    "lat": 43.895607,
+                    "lng": 125.137639
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "7002313064629561128",
+                "title": "兴隆水库",
+                "location": {
+                    "lat": 43.88006,
+                    "lng": 125.21218
+                },
+                "_distance": 330.9,
+                "_dir_desc": "东"
+            },
+            "street": {
+                "id": "1055418462445380907",
+                "title": "南阳路",
+                "location": {
+                    "lat": 43.875477,
+                    "lng": 125.240051
+                },
+                "_distance": 386.2,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "9450086224924678358",
+                "title": "万科城市之光",
+                "location": {
+                    "lat": 43.881008,
+                    "lng": 125.219343
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}

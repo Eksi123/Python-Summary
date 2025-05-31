@@ -1,0 +1,221 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "4e00eda0-0ee2-4295-adda-d4f106047c64",
+    "result": {
+        "location": {
+            "lat": 43.878722,
+            "lng": 125.268045
+        },
+        "address": "吉林省长春市绿园区万福街",
+        "formatted_addresses": {
+            "recommend": "绿园区新奥蓝城(万福街东)",
+            "rough": "绿园区新奥蓝城(万福街东)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "万福街",
+            "street_number": "万福街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.886013,
+                    "lng": 125.266846
+                },
+                "_distance": 84.5,
+                "_dir_desc": "东"
+            },
+            "business_area": {
+                "id": "1484231106270691",
+                "title": "正阳街",
+                "location": {
+                    "lat": 43.885513,
+                    "lng": 125.270417
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "1484231106270691",
+                "title": "正阳街",
+                "location": {
+                    "lat": 43.885513,
+                    "lng": 125.270417
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "4328398",
+                "title": "正阳街/锦阳路(路口)",
+                "location": {
+                    "lat": 43.87976,
+                    "lng": 125.27158
+                },
+                "_distance": 300.4,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220106004",
+                "title": "春城街道",
+                "location": {
+                    "lat": 43.874883,
+                    "lng": 125.271264
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "17460103960074194634",
+                "title": "万福街",
+                "location": {
+                    "lat": 43.886013,
+                    "lng": 125.266846
+                },
+                "_distance": 84.5,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "10466959673471537761",
+                "title": "新奥蓝城",
+                "location": {
+                    "lat": 43.877874,
+                    "lng": 125.26695
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "07fe092a-0214-45a5-9e14-c5d8a36ef9a0",
+    "result": {
+        "location": {
+            "lat": 43.878722,
+            "lng": 125.268045
+        },
+        "address": "吉林省长春市绿园区万福街",
+        "formatted_addresses": {
+            "recommend": "绿园区新奥蓝城(万福街东)",
+            "rough": "绿园区新奥蓝城(万福街东)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "万福街",
+            "street_number": "万福街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.886013,
+                    "lng": 125.266846
+                },
+                "_distance": 84.5,
+                "_dir_desc": "东"
+            },
+            "business_area": {
+                "id": "1484231106270691",
+                "title": "正阳街",
+                "location": {
+                    "lat": 43.885513,
+                    "lng": 125.270417
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "1484231106270691",
+                "title": "正阳街",
+                "location": {
+                    "lat": 43.885513,
+                    "lng": 125.270417
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "4328398",
+                "title": "正阳街/锦阳路(路口)",
+                "location": {
+                    "lat": 43.87976,
+                    "lng": 125.27158
+                },
+                "_distance": 300.4,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220106004",
+                "title": "春城街道",
+                "location": {
+                    "lat": 43.874883,
+                    "lng": 125.271264
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "17460103960074194634",
+                "title": "万福街",
+                "location": {
+                    "lat": 43.886013,
+                    "lng": 125.266846
+                },
+                "_distance": 84.5,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "10466959673471537761",
+                "title": "新奥蓝城",
+                "location": {
+                    "lat": 43.877874,
+                    "lng": 125.26695
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}

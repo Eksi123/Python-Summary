@@ -1,0 +1,1057 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "a365426d-7cf7-4e3a-abbe-7b1bc5eac754",
+    "result": {
+        "location": {
+            "lat": 43.793882,
+            "lng": 125.254602
+        },
+        "address": "吉林省长春市朝阳区顺达路1018号",
+        "formatted_addresses": {
+            "recommend": "朝阳区中艺文体中心(顺达路北)",
+            "rough": "朝阳区中艺文体中心(顺达路北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "顺达路",
+            "street_number": "顺达路1018号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3839752",
+                "title": "超然街/顺达路(路口)",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.25546
+                },
+                "_distance": 64.5,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "6565527306625200564570",
+                "title": "顺达路1018号",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.25457
+                },
+                "_distance": 12.8
+            },
+            "street": {
+                "id": "11314096658867379875",
+                "title": "顺达路",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.248825
+                },
+                "_distance": 6.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "2397883631725717959",
+                "title": "中艺文体中心",
+                "location": {
+                    "lat": 43.794376,
+                    "lng": 125.254463
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "9eb47745-ecd1-40fe-9460-8b2b4e9dcf10",
+    "result": {
+        "location": {
+            "lat": 43.777368,
+            "lng": 125.257108
+        },
+        "address": "吉林省长春市朝阳区超然街",
+        "formatted_addresses": {
+            "recommend": "朝阳区恒盛·豪庭(超然街东150米)",
+            "rough": "朝阳区恒盛·豪庭(超然街东150米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "超然街",
+            "street_number": "超然街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.78474,
+                    "lng": 125.255379
+                },
+                "_distance": 131.3,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "3857264",
+                "title": "超然街/丙十一路(路口)",
+                "location": {
+                    "lat": 43.77598,
+                    "lng": 125.2554
+                },
+                "_distance": 201,
+                "_dir_desc": "东北"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "10389285216013645191",
+                "title": "超然街",
+                "location": {
+                    "lat": 43.78474,
+                    "lng": 125.255379
+                },
+                "_distance": 131.3,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "10095384142257264593",
+                "title": "恒盛·豪庭",
+                "location": {
+                    "lat": 43.777445,
+                    "lng": 125.255129
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "919e9b5f-8e1c-4cc3-b965-641c150e4072",
+    "result": {
+        "location": {
+            "lat": 43.793732,
+            "lng": 125.252919
+        },
+        "address": "吉林省长春市朝阳区顺达路957号",
+        "formatted_addresses": {
+            "recommend": "朝阳区顺达路(长春英利汽车零部件有限公司)",
+            "rough": "朝阳区顺达路(长春英利汽车零部件有限公司)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "顺达路",
+            "street_number": "顺达路957号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3839752",
+                "title": "超然街/顺达路(路口)",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.25546
+                },
+                "_distance": 198.5,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "656552720116176066950",
+                "title": "顺达路957号",
+                "location": {
+                    "lat": 43.79387,
+                    "lng": 125.252502
+                },
+                "_distance": 36.8,
+                "_dir_desc": "东南"
+            },
+            "street": {
+                "id": "11314096658867379875",
+                "title": "顺达路",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.248825
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "9800122240980335849",
+                "title": "长春英利汽车零部件有限公司",
+                "location": {
+                    "lat": 43.792835,
+                    "lng": 125.252825
+                },
+                "_distance": 7,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "2b62d9a6-b725-462c-9b3e-b254cd9c65ca",
+    "result": {
+        "location": {
+            "lat": 43.715096,
+            "lng": 125.064897
+        },
+        "address": "吉林省长春市公主岭市G102",
+        "formatted_addresses": {
+            "recommend": "公主岭市现代富豪家园北(G102北)",
+            "rough": "公主岭市现代富豪家园北(G102北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "公主岭市",
+            "street": "G102",
+            "street_number": "G102"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220184",
+            "phone_area_code": "",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,公主岭市",
+            "location": {
+                "lat": 43.495285,
+                "lng": 124.793682
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "公主岭市"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.316711,
+                    "lng": 124.554489
+                },
+                "_distance": 249.2,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220184105",
+                "title": "范家屯镇",
+                "location": {
+                    "lat": 43.71749,
+                    "lng": 125.097852
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "12437619887209486509",
+                "title": "G102",
+                "location": {
+                    "lat": 43.316711,
+                    "lng": 124.554489
+                },
+                "_distance": 249.2,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "3270546631404626850",
+                "title": "现代富豪家园",
+                "location": {
+                    "lat": 43.714491,
+                    "lng": 125.066141
+                },
+                "_distance": 43.7,
+                "_dir_desc": "北"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "4fccc6fc-de23-4e18-a497-71c14966ca38",
+    "result": {
+        "location": {
+            "lat": 43.827693,
+            "lng": 125.153148
+        },
+        "address": "吉林省长春市绿园区和谐大街",
+        "formatted_addresses": {
+            "recommend": "绿园区华亿酒店(长春一汽店)东50米",
+            "rough": "绿园区华亿酒店(长春一汽店)东50米"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "和谐大街",
+            "street_number": "和谐大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.830444,
+                    "lng": 125.151459
+                },
+                "_distance": 33.1,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220106170",
+                "title": "长春汽车产业开发区",
+                "location": {
+                    "lat": 43.826296,
+                    "lng": 125.205725
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "2960113737504396096",
+                "title": "和谐大街",
+                "location": {
+                    "lat": 43.830444,
+                    "lng": 125.151459
+                },
+                "_distance": 33.1,
+                "_dir_desc": "南"
+            },
+            "landmark_l1": {
+                "id": "3305215314694346941",
+                "title": "长春汽车工业高等专科学校",
+                "location": {
+                    "lat": 43.82948,
+                    "lng": 125.14691
+                },
+                "_distance": 103.4,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "3358303608694808992",
+                "title": "华亿酒店(长春一汽店)",
+                "location": {
+                    "lat": 43.827505,
+                    "lng": 125.152322
+                },
+                "_distance": 69.5,
+                "_dir_desc": "东"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "1da64b89-ed55-44ea-8d2c-21faf60fa205",
+    "result": {
+        "location": {
+            "lat": 43.779119,
+            "lng": 125.25864
+        },
+        "address": "吉林省长春市朝阳区创意路",
+        "formatted_addresses": {
+            "recommend": "朝阳区恒盛·豪庭(创意路南100米)",
+            "rough": "朝阳区恒盛·豪庭(创意路南100米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "创意路",
+            "street_number": "创意路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.780342,
+                    "lng": 125.238739
+                },
+                "_distance": 113.9,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "3854498",
+                "title": "创意路/超凡大街(路口)",
+                "location": {
+                    "lat": 43.78023,
+                    "lng": 125.26228
+                },
+                "_distance": 311.8,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9257690259528888295",
+                "title": "创意路",
+                "location": {
+                    "lat": 43.780342,
+                    "lng": 125.238739
+                },
+                "_distance": 113.9,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "10095384142257264593",
+                "title": "恒盛·豪庭",
+                "location": {
+                    "lat": 43.777445,
+                    "lng": 125.255129
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "c9c14386-5a79-41b0-88fe-8d3e2fcf6322",
+    "result": {
+        "location": {
+            "lat": 43.793882,
+            "lng": 125.254602
+        },
+        "address": "吉林省长春市朝阳区顺达路1018号",
+        "formatted_addresses": {
+            "recommend": "朝阳区中艺文体中心(顺达路北)",
+            "rough": "朝阳区中艺文体中心(顺达路北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "顺达路",
+            "street_number": "顺达路1018号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3839752",
+                "title": "超然街/顺达路(路口)",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.25546
+                },
+                "_distance": 64.5,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "6565527306625200564570",
+                "title": "顺达路1018号",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.25457
+                },
+                "_distance": 12.8
+            },
+            "street": {
+                "id": "11314096658867379875",
+                "title": "顺达路",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.248825
+                },
+                "_distance": 6.9,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "2397883631725717959",
+                "title": "中艺文体中心",
+                "location": {
+                    "lat": 43.794376,
+                    "lng": 125.254463
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "e0c27c9f-6700-4da7-b7f3-1a420d5de5ec",
+    "result": {
+        "location": {
+            "lat": 43.777368,
+            "lng": 125.257108
+        },
+        "address": "吉林省长春市朝阳区超然街",
+        "formatted_addresses": {
+            "recommend": "朝阳区恒盛·豪庭(超然街东150米)",
+            "rough": "朝阳区恒盛·豪庭(超然街东150米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "超然街",
+            "street_number": "超然街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.78474,
+                    "lng": 125.255379
+                },
+                "_distance": 131.3,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "3857264",
+                "title": "超然街/丙十一路(路口)",
+                "location": {
+                    "lat": 43.77598,
+                    "lng": 125.2554
+                },
+                "_distance": 201,
+                "_dir_desc": "东北"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "10389285216013645191",
+                "title": "超然街",
+                "location": {
+                    "lat": 43.78474,
+                    "lng": 125.255379
+                },
+                "_distance": 131.3,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "10095384142257264593",
+                "title": "恒盛·豪庭",
+                "location": {
+                    "lat": 43.777445,
+                    "lng": 125.255129
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "9768b18c-a1ea-4963-9b8c-9eb591da75e2",
+    "result": {
+        "location": {
+            "lat": 43.793732,
+            "lng": 125.252919
+        },
+        "address": "吉林省长春市朝阳区顺达路957号",
+        "formatted_addresses": {
+            "recommend": "朝阳区顺达路(长春英利汽车零部件有限公司)",
+            "rough": "朝阳区顺达路(长春英利汽车零部件有限公司)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "顺达路",
+            "street_number": "顺达路957号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3839752",
+                "title": "超然街/顺达路(路口)",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.25546
+                },
+                "_distance": 198.5,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "656552720116176066950",
+                "title": "顺达路957号",
+                "location": {
+                    "lat": 43.79387,
+                    "lng": 125.252502
+                },
+                "_distance": 36.8,
+                "_dir_desc": "东南"
+            },
+            "street": {
+                "id": "11314096658867379875",
+                "title": "顺达路",
+                "location": {
+                    "lat": 43.79377,
+                    "lng": 125.248825
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "9800122240980335849",
+                "title": "长春英利汽车零部件有限公司",
+                "location": {
+                    "lat": 43.792835,
+                    "lng": 125.252825
+                },
+                "_distance": 7,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "3af5180f-86cc-4e28-9e9e-2231e679be3a",
+    "result": {
+        "location": {
+            "lat": 43.715096,
+            "lng": 125.064897
+        },
+        "address": "吉林省长春市公主岭市G102",
+        "formatted_addresses": {
+            "recommend": "公主岭市现代富豪家园北(G102北)",
+            "rough": "公主岭市现代富豪家园北(G102北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "公主岭市",
+            "street": "G102",
+            "street_number": "G102"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220184",
+            "phone_area_code": "",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,公主岭市",
+            "location": {
+                "lat": 43.495285,
+                "lng": 124.793682
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "公主岭市"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.316711,
+                    "lng": 124.554489
+                },
+                "_distance": 249.2,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220184105",
+                "title": "范家屯镇",
+                "location": {
+                    "lat": 43.71749,
+                    "lng": 125.097852
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "12437619887209486509",
+                "title": "G102",
+                "location": {
+                    "lat": 43.316711,
+                    "lng": 124.554489
+                },
+                "_distance": 249.2,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "3270546631404626850",
+                "title": "现代富豪家园",
+                "location": {
+                    "lat": 43.714491,
+                    "lng": 125.066141
+                },
+                "_distance": 43.7,
+                "_dir_desc": "北"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "9aaa8cfc-c4f0-441c-96cc-7f03578c077a",
+    "result": {
+        "location": {
+            "lat": 43.827693,
+            "lng": 125.153148
+        },
+        "address": "吉林省长春市绿园区和谐大街",
+        "formatted_addresses": {
+            "recommend": "绿园区华亿酒店(长春一汽店)东50米",
+            "rough": "绿园区华亿酒店(长春一汽店)东50米"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区",
+            "street": "和谐大街",
+            "street_number": "和谐大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220106",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,绿园区",
+            "location": {
+                "lat": 43.881047,
+                "lng": 125.256214
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "绿园区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.830444,
+                    "lng": 125.151459
+                },
+                "_distance": 33.1,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220106170",
+                "title": "长春汽车产业开发区",
+                "location": {
+                    "lat": 43.826296,
+                    "lng": 125.205725
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "2960113737504396096",
+                "title": "和谐大街",
+                "location": {
+                    "lat": 43.830444,
+                    "lng": 125.151459
+                },
+                "_distance": 33.1,
+                "_dir_desc": "南"
+            },
+            "landmark_l1": {
+                "id": "3305215314694346941",
+                "title": "长春汽车工业高等专科学校",
+                "location": {
+                    "lat": 43.82948,
+                    "lng": 125.14691
+                },
+                "_distance": 103.4,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "3358303608694808992",
+                "title": "华亿酒店(长春一汽店)",
+                "location": {
+                    "lat": 43.827505,
+                    "lng": 125.152322
+                },
+                "_distance": 69.5,
+                "_dir_desc": "东"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "e89ae149-f830-408f-b2cb-bca08fe5c07b",
+    "result": {
+        "location": {
+            "lat": 43.779119,
+            "lng": 125.25864
+        },
+        "address": "吉林省长春市朝阳区创意路",
+        "formatted_addresses": {
+            "recommend": "朝阳区恒盛·豪庭(创意路南100米)",
+            "rough": "朝阳区恒盛·豪庭(创意路南100米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区",
+            "street": "创意路",
+            "street_number": "创意路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220104",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,朝阳区",
+            "location": {
+                "lat": 43.833845,
+                "lng": 125.288168
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "朝阳区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.780342,
+                    "lng": 125.238739
+                },
+                "_distance": 113.9,
+                "_dir_desc": "南"
+            },
+            "crossroad": {
+                "id": "3854498",
+                "title": "创意路/超凡大街(路口)",
+                "location": {
+                    "lat": 43.78023,
+                    "lng": 125.26228
+                },
+                "_distance": 311.8,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220104200",
+                "title": "双德乡",
+                "location": {
+                    "lat": 43.831788,
+                    "lng": 125.283024
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "9257690259528888295",
+                "title": "创意路",
+                "location": {
+                    "lat": 43.780342,
+                    "lng": 125.238739
+                },
+                "_distance": 113.9,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "10095384142257264593",
+                "title": "恒盛·豪庭",
+                "location": {
+                    "lat": 43.777445,
+                    "lng": 125.255129
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}

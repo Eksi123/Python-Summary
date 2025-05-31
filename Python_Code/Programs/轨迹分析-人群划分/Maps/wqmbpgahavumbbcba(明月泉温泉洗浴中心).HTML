@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_4ec5c139e9342fcc44fb404ca1625fef {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_4ec5c139e9342fcc44fb404ca1625fef" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_4ec5c139e9342fcc44fb404ca1625fef = L.map(
+                "map_4ec5c139e9342fcc44fb404ca1625fef",
+                {
+                    center: [41.703746, 123.464054],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 18,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fc30afb6df3303551d04dc33504f7eb2 = L.tileLayer(
+                "https://rt0.map.gtimg.com/tile?z={z}\u0026x={x}\u0026y={-y}",
+                {"attribution": "default", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_4ec5c139e9342fcc44fb404ca1625fef);
+        
+    
+            var marker_cluster_31574aa8991532eb7c222bc42e82994f = L.markerClusterGroup(
+                {}
+            );
+            map_4ec5c139e9342fcc44fb404ca1625fef.addLayer(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var marker_4b1636907d237dafebac80b2e08861f0 = L.marker(
+                [41.693605253164, 123.43972159572542],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_2802fc9452d61086eb456832e32dc031 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_4b1636907d237dafebac80b2e08861f0.setIcon(icon_2802fc9452d61086eb456832e32dc031);
+        
+    
+            marker_4b1636907d237dafebac80b2e08861f0.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6045cd99546899bd93f2cfde9ed10dc2 = L.marker(
+                [41.66628502598655, 123.45512670790812],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_cefc78fdfbcbba47aa94ad9ff2f844ea = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_6045cd99546899bd93f2cfde9ed10dc2.setIcon(icon_cefc78fdfbcbba47aa94ad9ff2f844ea);
+        
+    
+            marker_6045cd99546899bd93f2cfde9ed10dc2.bindTooltip(
+                `<div>
+                     浑南区新运河路(中央公园音乐喷泉)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3a6aa033bf45ed94571e79db287b21ac = L.marker(
+                [41.69357336049867, 123.43965269115355],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_683b6053ce4597d710e4af335ce34995 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_3a6aa033bf45ed94571e79db287b21ac.setIcon(icon_683b6053ce4597d710e4af335ce34995);
+        
+    
+            marker_3a6aa033bf45ed94571e79db287b21ac.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_84084a490312bc2d407e9005f48c73c3 = L.marker(
+                [41.68721278089905, 123.42683744378886],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_9a23b3039172d97ed15a1c4aad18caa6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_84084a490312bc2d407e9005f48c73c3.setIcon(icon_9a23b3039172d97ed15a1c4aad18caa6);
+        
+    
+            marker_84084a490312bc2d407e9005f48c73c3.bindTooltip(
+                `<div>
+                     浑南区百荷湾(白塔街东50米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7a75ba8b0152c5f196b86dfc742e8b70 = L.marker(
+                [41.69356027077619, 123.4397066111341],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_ed3e3df7728111b55d32a9411fca5909 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_7a75ba8b0152c5f196b86dfc742e8b70.setIcon(icon_ed3e3df7728111b55d32a9411fca5909);
+        
+    
+            marker_7a75ba8b0152c5f196b86dfc742e8b70.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e743b8d9f598847bc2705057f87a6599 = L.marker(
+                [41.74399831985821, 123.39382061106102],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_8af3af61884768c0d349a154e8f1789f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_e743b8d9f598847bc2705057f87a6599.setIcon(icon_8af3af61884768c0d349a154e8f1789f);
+        
+    
+            marker_e743b8d9f598847bc2705057f87a6599.bindTooltip(
+                `<div>
+                     沈阳市南昌中学(长白岛校区)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b3671150db441e368be2f48d497c2cb3 = L.marker(
+                [41.81211780625139, 123.53132166911747],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_54752651b405b9e8e2970140099e4a0b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_b3671150db441e368be2f48d497c2cb3.setIcon(icon_54752651b405b9e8e2970140099e4a0b);
+        
+    
+            marker_b3671150db441e368be2f48d497c2cb3.bindTooltip(
+                `<div>
+                     沈河区辽宁尊荣和顺汽车销售服务有限公司(东陵路南)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2b0b91d49e633f89026aecbfdb0dc328 = L.marker(
+                [41.69356833862744, 123.4396656716416],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_a000798e00590d515d8223972edce991 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_2b0b91d49e633f89026aecbfdb0dc328.setIcon(icon_a000798e00590d515d8223972edce991);
+        
+    
+            marker_2b0b91d49e633f89026aecbfdb0dc328.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5371d26c7a46d33379293bc1e18a981a = L.marker(
+                [41.69360718184286, 123.43976553213462],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_1676b9f28352d9c295ad22b046539d9c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_5371d26c7a46d33379293bc1e18a981a.setIcon(icon_1676b9f28352d9c295ad22b046539d9c);
+        
+    
+            marker_5371d26c7a46d33379293bc1e18a981a.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7e6b2b51920f2d22991aafc5b8b4a7a7 = L.marker(
+                [41.69422622783244, 123.44040268068002],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_dd7f008bbd75d0f3be625ff6938e0776 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_7e6b2b51920f2d22991aafc5b8b4a7a7.setIcon(icon_dd7f008bbd75d0f3be625ff6938e0776);
+        
+    
+            marker_7e6b2b51920f2d22991aafc5b8b4a7a7.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔河路南200米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b85f01aab287bcbf1d58a8ce931c111e = L.marker(
+                [41.68716583612774, 123.42677947622995],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_2664d5f7fcbfe1eae2a9cb6d8efd94f1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_b85f01aab287bcbf1d58a8ce931c111e.setIcon(icon_2664d5f7fcbfe1eae2a9cb6d8efd94f1);
+        
+    
+            marker_b85f01aab287bcbf1d58a8ce931c111e.bindTooltip(
+                `<div>
+                     浑南区百荷湾(白塔街东50米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_83611080756a0fcbddf8695208fce178 = L.marker(
+                [41.703655936072586, 123.46414925022684],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_97e7f0121c8c08ec633af0736cf5ff23 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_83611080756a0fcbddf8695208fce178.setIcon(icon_97e7f0121c8c08ec633af0736cf5ff23);
+        
+    
+            marker_83611080756a0fcbddf8695208fce178.bindTooltip(
+                `<div>
+                     浑南区泰奕夏园南50米(双深路)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2eaeb05b8f808d3b08f35d562db2caf8 = L.marker(
+                [41.693628219202445, 123.43974456559212],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_aa60a3ad5640777a607877c11dda0cda = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_2eaeb05b8f808d3b08f35d562db2caf8.setIcon(icon_aa60a3ad5640777a607877c11dda0cda);
+        
+    
+            marker_2eaeb05b8f808d3b08f35d562db2caf8.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cc9ae84af0ae7cea1422f1929dd3b495 = L.marker(
+                [41.74368563024231, 123.45514955635244],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_e4653003315f81aefed4724b828211df = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_cc9ae84af0ae7cea1422f1929dd3b495.setIcon(icon_e4653003315f81aefed4724b828211df);
+        
+    
+            marker_cc9ae84af0ae7cea1422f1929dd3b495.bindTooltip(
+                `<div>
+                     盛京大奥莱北
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_be047bc4546be54dc2af990a2cf2bf81 = L.marker(
+                [41.69359229348953, 123.43969563158367],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_4f555ce4b9f13d01c560ad13cdcdccb7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_be047bc4546be54dc2af990a2cf2bf81.setIcon(icon_4f555ce4b9f13d01c560ad13cdcdccb7);
+        
+    
+            marker_be047bc4546be54dc2af990a2cf2bf81.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6484e2309f9a8a04f7249d705c11d80e = L.marker(
+                [43.87371961172074, 125.26790626922558],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_fa38d96690a3eaac5a14c846b6d24ad9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_6484e2309f9a8a04f7249d705c11d80e.setIcon(icon_fa38d96690a3eaac5a14c846b6d24ad9);
+        
+    
+            marker_6484e2309f9a8a04f7249d705c11d80e.bindTooltip(
+                `<div>
+                     绿园区银松小区(创业大街南)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f130b1136eb51a70b9f8ce7ae40eb4c3 = L.marker(
+                [43.87370160609497, 125.26788324746664],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_3ea5590c7d09813f07aee616955dff02 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_f130b1136eb51a70b9f8ce7ae40eb4c3.setIcon(icon_3ea5590c7d09813f07aee616955dff02);
+        
+    
+            marker_f130b1136eb51a70b9f8ce7ae40eb4c3.bindTooltip(
+                `<div>
+                     绿园区银松小区(创业大街南)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_292d04763b98beccd9fc5d99a9656478 = L.marker(
+                [43.75921032492623, 125.8689158248284],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_e20c0a63ede5953aaec480c30efee9cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_292d04763b98beccd9fc5d99a9656478.setIcon(icon_e20c0a63ede5953aaec480c30efee9cf);
+        
+    
+            marker_292d04763b98beccd9fc5d99a9656478.bindTooltip(
+                `<div>
+                     永吉县万泉居温泉养老小区西100米(长吉南线北)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bd9261389e803f20588ee36dfc2e18de = L.marker(
+                [43.74307209778728, 125.89339138642238],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_6b644d3a10cff30143df03ee0c91b136 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_bd9261389e803f20588ee36dfc2e18de.setIcon(icon_6b644d3a10cff30143df03ee0c91b136);
+        
+    
+            marker_bd9261389e803f20588ee36dfc2e18de.bindTooltip(
+                `<div>
+                     永吉县丽辉超市(万昌镇店)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_324cebdf4395b4c78121accc0c1ac183 = L.marker(
+                [43.80412387973518, 125.70090974245366],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_3a58390aa1f25087feab5c88da39a75e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_324cebdf4395b4c78121accc0c1ac183.setIcon(icon_3a58390aa1f25087feab5c88da39a75e);
+        
+    
+            marker_324cebdf4395b4c78121accc0c1ac183.bindTooltip(
+                `<div>
+                     二道区莲花印象小区(东自由大路南)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6c5f59d1fff6ba1ecf49bbc99e4af025 = L.marker(
+                [41.69354643433753, 123.43960475670696],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_7f75986ffc2b834c180c740dd9d6f27d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_6c5f59d1fff6ba1ecf49bbc99e4af025.setIcon(icon_7f75986ffc2b834c180c740dd9d6f27d);
+        
+    
+            marker_6c5f59d1fff6ba1ecf49bbc99e4af025.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_994c41d994a27f899f371a8723b33cec = L.marker(
+                [41.694451032605535, 123.43805904840012],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_e00d5d6b9ee7ddcbe0a33dd25bebfe14 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_994c41d994a27f899f371a8723b33cec.setIcon(icon_e00d5d6b9ee7ddcbe0a33dd25bebfe14);
+        
+    
+            marker_994c41d994a27f899f371a8723b33cec.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fc17c82dfef7afbde2024a5042566294 = L.marker(
+                [41.69361740285511, 123.4396307291586],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_4e0837f7a35e83018c5885e6fcce0169 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_fc17c82dfef7afbde2024a5042566294.setIcon(icon_4e0837f7a35e83018c5885e6fcce0169);
+        
+    
+            marker_fc17c82dfef7afbde2024a5042566294.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7466877c2bbdb6709349df7379ff05d0 = L.marker(
+                [41.6871875945085, 123.4270053259274],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_2941d436dab4bd33be237680d1b18af2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_7466877c2bbdb6709349df7379ff05d0.setIcon(icon_2941d436dab4bd33be237680d1b18af2);
+        
+    
+            marker_7466877c2bbdb6709349df7379ff05d0.bindTooltip(
+                `<div>
+                     浑南区百荷湾(白塔街东50米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9638278d75791c6f29837c905b771863 = L.marker(
+                [41.74423834601804, 123.3938316591787],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_aaa82096e0abcf26d9d5b2b5bcacb2d6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_9638278d75791c6f29837c905b771863.setIcon(icon_aaa82096e0abcf26d9d5b2b5bcacb2d6);
+        
+    
+            marker_9638278d75791c6f29837c905b771863.bindTooltip(
+                `<div>
+                     沈阳市南昌中学(长白岛校区)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_000d96c11cbcaed1f153bd15709b36e4 = L.marker(
+                [41.69361933007, 123.43967566435332],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_3f0e72a0b7fa72d9ba5c6df40a9e66a2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_000d96c11cbcaed1f153bd15709b36e4.setIcon(icon_3f0e72a0b7fa72d9ba5c6df40a9e66a2);
+        
+    
+            marker_000d96c11cbcaed1f153bd15709b36e4.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_70b0664ebd0eaac279ffae026ab879ed = L.marker(
+                [41.68724490475071, 123.42672752222649],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_245427f6929eb4d33c692332164a0601 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_70b0664ebd0eaac279ffae026ab879ed.setIcon(icon_245427f6929eb4d33c692332164a0601);
+        
+    
+            marker_70b0664ebd0eaac279ffae026ab879ed.bindTooltip(
+                `<div>
+                     浑南区百荷湾(白塔街东50米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e6975fbef59edadcfb210217367cbb7f = L.marker(
+                [41.74403131118753, 123.39378957558398],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_e11bfcf115ef04aa5e7962dbd33134af = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_e6975fbef59edadcfb210217367cbb7f.setIcon(icon_e11bfcf115ef04aa5e7962dbd33134af);
+        
+    
+            marker_e6975fbef59edadcfb210217367cbb7f.bindTooltip(
+                `<div>
+                     和平区长白格林·观堂(和锦街)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c64da3ddec16df78c60c95286471a604 = L.marker(
+                [41.70379354203664, 123.46391191553506],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_0ef562b280538d996cdec6d48d31655f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_c64da3ddec16df78c60c95286471a604.setIcon(icon_0ef562b280538d996cdec6d48d31655f);
+        
+    
+            marker_c64da3ddec16df78c60c95286471a604.bindTooltip(
+                `<div>
+                     浑南区泰奕夏园南50米(双深路)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_89834ae0b10662caf683e22f91e7b6ed = L.marker(
+                [41.69364717484274, 123.43977352614507],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_277348e246227607bc804028f3cf0b5a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_89834ae0b10662caf683e22f91e7b6ed.setIcon(icon_277348e246227607bc804028f3cf0b5a);
+        
+    
+            marker_89834ae0b10662caf683e22f91e7b6ed.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7ee1ad63038732a6e7ec178b0dbc2950 = L.marker(
+                [41.68719389018989, 123.42673351101966],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_ff72a6aabc81cbaf5577c9c86de916d2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_7ee1ad63038732a6e7ec178b0dbc2950.setIcon(icon_ff72a6aabc81cbaf5577c9c86de916d2);
+        
+    
+            marker_7ee1ad63038732a6e7ec178b0dbc2950.bindTooltip(
+                `<div>
+                     浑南区百荷湾(白塔街东50米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b844582f55a247e165a6b921ad2bb86c = L.marker(
+                [41.693563349244805, 123.43965868106544],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_e236304f755ddb76b7fa9faaf6e4ba8a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_b844582f55a247e165a6b921ad2bb86c.setIcon(icon_e236304f755ddb76b7fa9faaf6e4ba8a);
+        
+    
+            marker_b844582f55a247e165a6b921ad2bb86c.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2ff1a58a180278cd0ac36c40d9f3062e = L.marker(
+                [41.74395736954976, 123.39396378974187],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_b669042f8082adb339d2a99fb9abca57 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_2ff1a58a180278cd0ac36c40d9f3062e.setIcon(icon_b669042f8082adb339d2a99fb9abca57);
+        
+    
+            marker_2ff1a58a180278cd0ac36c40d9f3062e.bindTooltip(
+                `<div>
+                     和平区沈阳市南昌中学(长白岛校区)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_681cbe5d3e2e131f40e118d8db4b3d20 = L.marker(
+                [41.69363019345354, 123.4397605426391],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_ea5e7ca67b3af5c3ae24fa09d4ac3f46 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_681cbe5d3e2e131f40e118d8db4b3d20.setIcon(icon_ea5e7ca67b3af5c3ae24fa09d4ac3f46);
+        
+    
+            marker_681cbe5d3e2e131f40e118d8db4b3d20.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c1a71d67fa9f14909bd2be105596f540 = L.marker(
+                [41.70378707270925, 123.46410139909749],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_15b2b29a43ceb2dbcb95ff9982a5045a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_c1a71d67fa9f14909bd2be105596f540.setIcon(icon_15b2b29a43ceb2dbcb95ff9982a5045a);
+        
+    
+            marker_c1a71d67fa9f14909bd2be105596f540.bindTooltip(
+                `<div>
+                     浑南区泰奕夏园南50米(双深路北)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1e8cdbcad9dbd20ae7c2dddec678df99 = L.marker(
+                [41.69361437155391, 123.43964970126908],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_82dc6724f36b35ed73ea9b85db59aaf3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_1e8cdbcad9dbd20ae7c2dddec678df99.setIcon(icon_82dc6724f36b35ed73ea9b85db59aaf3);
+        
+    
+            marker_1e8cdbcad9dbd20ae7c2dddec678df99.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_eb01e2ac4e68ca4b487c29f4365ddfff = L.marker(
+                [41.68281369853116, 123.4570156022617],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_dde543864f479f748c3c55da5cc780e4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_eb01e2ac4e68ca4b487c29f4365ddfff.setIcon(icon_dde543864f479f748c3c55da5cc780e4);
+        
+    
+            marker_eb01e2ac4e68ca4b487c29f4365ddfff.bindTooltip(
+                `<div>
+                     浑南区沈阳创新天地(智慧三街西100米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e1a99980b3c1d57e2c095596ba69bc99 = L.marker(
+                [41.69362532122358, 123.43968165651152],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_944979a80ae8cceade3fd16c62817b84 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_e1a99980b3c1d57e2c095596ba69bc99.setIcon(icon_944979a80ae8cceade3fd16c62817b84);
+        
+    
+            marker_e1a99980b3c1d57e2c095596ba69bc99.bindTooltip(
+                `<div>
+                     浑南区理想新城(白塔三街东150米)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_652a7353bce9491f9798bdacf7c55f24 = L.marker(
+                [41.72193042525717, 123.45280474160332],
+                {}
+            ).addTo(marker_cluster_31574aa8991532eb7c222bc42e82994f);
+        
+    
+            var icon_a91611d51aef1cbdf5f24f79fd6cbe31 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "beige", "prefix": "glyphicon"}
+            );
+            marker_652a7353bce9491f9798bdacf7c55f24.setIcon(icon_a91611d51aef1cbdf5f24f79fd6cbe31);
+        
+    
+            marker_652a7353bce9491f9798bdacf7c55f24.bindTooltip(
+                `<div>
+                     浑南区沈阳市不动产登记中心浑南分中心西(高歌路南)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>

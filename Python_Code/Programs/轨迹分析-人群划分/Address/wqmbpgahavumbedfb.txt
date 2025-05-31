@@ -1,0 +1,1719 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "7e96cc87-8927-49a1-8efb-63cceb8183e1",
+    "result": {
+        "location": {
+            "lat": 43.818026,
+            "lng": 125.3311
+        },
+        "address": "吉林省长春市南关区南环城路3066号",
+        "formatted_addresses": {
+            "recommend": "南关区长春市国土资源信息中心(长春世界雕塑园南)",
+            "rough": "南关区长春市国土资源信息中心(长春世界雕塑园南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "南环城路",
+            "street_number": "南环城路3066号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3830499",
+                "title": "人民大街/南环城路(路口)",
+                "location": {
+                    "lat": 43.81942,
+                    "lng": 125.32682
+                },
+                "_distance": 371.2,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "65655213956857550477200",
+                "title": "南环城路3066号",
+                "location": {
+                    "lat": 43.817976,
+                    "lng": 125.331501
+                },
+                "_distance": 32.6,
+                "_dir_desc": "西"
+            },
+            "street": {
+                "id": "113920403530910423",
+                "title": "南环城路",
+                "location": {
+                    "lat": 43.818481,
+                    "lng": 125.334465
+                },
+                "_distance": 35.5,
+                "_dir_desc": "南"
+            },
+            "landmark_l1": {
+                "id": "8552748662484031008",
+                "title": "长春世界雕塑园",
+                "location": {
+                    "lat": 43.82272,
+                    "lng": 125.33366
+                },
+                "_distance": 60.3,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "14854001477741194990",
+                "title": "长春市国土资源信息中心",
+                "location": {
+                    "lat": 43.817468,
+                    "lng": 125.331605
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "ca5638fa-cab1-419b-84c0-5dbc3654abe6",
+    "result": {
+        "location": {
+            "lat": 43.817042,
+            "lng": 125.322512
+        },
+        "address": "吉林省长春市南关区政兴路",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "政兴路",
+            "street_number": "政兴路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 49.3,
+                "_dir_desc": "东"
+            },
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "3833992",
+                "title": "华新街/政兴路(路口)",
+                "location": {
+                    "lat": 43.817,
+                    "lng": 125.3182
+                },
+                "_distance": 340.5,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 262.3,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 49.3,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "78645a76-bbf2-4be7-a775-0a2efad1a021",
+    "result": {
+        "location": {
+            "lat": 43.8181,
+            "lng": 125.322818
+        },
+        "address": "吉林省长春市南关区政兴路",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "政兴路",
+            "street_number": "政兴路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 15,
+                "_dir_desc": "南"
+            },
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "37098200",
+                "title": "人民大街/东蔚山路(路口)",
+                "location": {
+                    "lat": 43.81981,
+                    "lng": 125.32573
+                },
+                "_distance": 295.7,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 373.4,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 15,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 1.1,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "2309a957-2e08-446d-9642-290203646478",
+    "result": {
+        "location": {
+            "lat": 43.817669,
+            "lng": 125.323574
+        },
+        "address": "吉林省长春市南关区人民大街",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "人民大街",
+            "street_number": "人民大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.859737,
+                    "lng": 125.325233
+                },
+                "_distance": 64,
+                "_dir_desc": "南"
+            },
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "3833996",
+                "title": "人民大街/市府北路(路口)",
+                "location": {
+                    "lat": 43.81831,
+                    "lng": 125.32606
+                },
+                "_distance": 206.3,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 370.7,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "5783012607957391972",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.859737,
+                    "lng": 125.325233
+                },
+                "_distance": 64,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "ba004b85-d022-4baa-923e-b98d45fdd872",
+    "result": {
+        "location": {
+            "lat": 43.791447,
+            "lng": 125.302582
+        },
+        "address": "吉林省长春市南关区华明街",
+        "formatted_addresses": {
+            "recommend": "南关区南部家园(华明街东)",
+            "rough": "南关区南部家园(华明街东)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "华明街",
+            "street_number": "华明街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.80093,
+                    "lng": 125.302376
+                },
+                "_distance": 5.8,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "14390434931618099979",
+                "title": "华明街",
+                "location": {
+                    "lat": 43.80093,
+                    "lng": 125.302376
+                },
+                "_distance": 5.8,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "18263784807739947853",
+                "title": "南部家园",
+                "location": {
+                    "lat": 43.790016,
+                    "lng": 125.303856
+                },
+                "_distance": 2.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "fd584ff7-0aea-4f5b-8fc7-29b56df717c1",
+    "result": {
+        "location": {
+            "lat": 43.794761,
+            "lng": 125.291612
+        },
+        "address": "吉林省长春市南关区华信街",
+        "formatted_addresses": {
+            "recommend": "南关区八一·水韵城(华信街西)",
+            "rough": "南关区八一·水韵城(华信街西)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "华信街",
+            "street_number": "华信街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.792465,
+                    "lng": 125.29216
+                },
+                "_distance": 42,
+                "_dir_desc": "西"
+            },
+            "crossroad": {
+                "id": "11131583",
+                "title": "金宇大路/前进大街(路口)",
+                "location": {
+                    "lat": 43.79649,
+                    "lng": 125.29511
+                },
+                "_distance": 334.7,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "12275978492862390583",
+                "title": "华信街",
+                "location": {
+                    "lat": 43.792465,
+                    "lng": 125.29216
+                },
+                "_distance": 42,
+                "_dir_desc": "西"
+            },
+            "landmark_l2": {
+                "id": "11224192963145457411",
+                "title": "八一·水韵城",
+                "location": {
+                    "lat": 43.793239,
+                    "lng": 125.291341
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "1fea2e77-1751-49ba-bc41-e330d7d80249",
+    "result": {
+        "location": {
+            "lat": 43.816956,
+            "lng": 125.320512
+        },
+        "address": "吉林省长春市南关区政兴路",
+        "formatted_addresses": {
+            "recommend": "南关区长春市政务服务中心南(长春市人民政府西)",
+            "rough": "南关区长春市政务服务中心南(长春市人民政府西)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "政兴路",
+            "street_number": "政兴路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 16.3,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "3833992",
+                "title": "华新街/政兴路(路口)",
+                "location": {
+                    "lat": 43.817,
+                    "lng": 125.3182
+                },
+                "_distance": 180.1,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 195.3,
+                "_dir_desc": "北"
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 16.3,
+                "_dir_desc": "北"
+            },
+            "landmark_l1": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 109.1,
+                "_dir_desc": "西"
+            },
+            "landmark_l2": {
+                "id": "7335086483700552544",
+                "title": "长春市政务服务中心",
+                "location": {
+                    "lat": 43.817695,
+                    "lng": 125.320198
+                },
+                "_distance": 86,
+                "_dir_desc": "南"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "6334d7f5-0b6c-4634-97b6-08cc42269f0c",
+    "result": {
+        "location": {
+            "lat": 43.816205,
+            "lng": 125.32361
+        },
+        "address": "吉林省长春市南关区人民大街10111号",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "人民大街",
+            "street_number": "人民大街10111号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "3833996",
+                "title": "人民大街/市府北路(路口)",
+                "location": {
+                    "lat": 43.81831,
+                    "lng": 125.32606
+                },
+                "_distance": 300.2,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 275.6,
+                "_dir_desc": "东北"
+            },
+            "street_number": {
+                "id": "6565525081105849724080",
+                "title": "人民大街10111号",
+                "location": {
+                    "lat": 43.81636,
+                    "lng": 125.32362
+                },
+                "_distance": 17.3
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 142.9,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "8b49fc70-0044-4dc3-a355-2a590b3bef96",
+    "result": {
+        "location": {
+            "lat": 43.818026,
+            "lng": 125.3311
+        },
+        "address": "吉林省长春市南关区南环城路3066号",
+        "formatted_addresses": {
+            "recommend": "南关区长春市国土资源信息中心(长春世界雕塑园南)",
+            "rough": "南关区长春市国土资源信息中心(长春世界雕塑园南)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "南环城路",
+            "street_number": "南环城路3066号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3830499",
+                "title": "人民大街/南环城路(路口)",
+                "location": {
+                    "lat": 43.81942,
+                    "lng": 125.32682
+                },
+                "_distance": 371.2,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "65655213956857550477200",
+                "title": "南环城路3066号",
+                "location": {
+                    "lat": 43.817976,
+                    "lng": 125.331501
+                },
+                "_distance": 32.6,
+                "_dir_desc": "西"
+            },
+            "street": {
+                "id": "113920403530910423",
+                "title": "南环城路",
+                "location": {
+                    "lat": 43.818481,
+                    "lng": 125.334465
+                },
+                "_distance": 35.5,
+                "_dir_desc": "南"
+            },
+            "landmark_l1": {
+                "id": "8552748662484031008",
+                "title": "长春世界雕塑园",
+                "location": {
+                    "lat": 43.82272,
+                    "lng": 125.33366
+                },
+                "_distance": 60.3,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "14854001477741194990",
+                "title": "长春市国土资源信息中心",
+                "location": {
+                    "lat": 43.817468,
+                    "lng": 125.331605
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "392ed5a9-d218-4e0f-bbf1-139a6ce1479e",
+    "result": {
+        "location": {
+            "lat": 43.817042,
+            "lng": 125.322512
+        },
+        "address": "吉林省长春市南关区政兴路",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "政兴路",
+            "street_number": "政兴路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 49.3,
+                "_dir_desc": "东"
+            },
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "3833992",
+                "title": "华新街/政兴路(路口)",
+                "location": {
+                    "lat": 43.817,
+                    "lng": 125.3182
+                },
+                "_distance": 340.5,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 262.3,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 49.3,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "644334f7-862f-45b5-99ae-488de8ef1081",
+    "result": {
+        "location": {
+            "lat": 43.8181,
+            "lng": 125.322818
+        },
+        "address": "吉林省长春市南关区政兴路",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "政兴路",
+            "street_number": "政兴路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 15,
+                "_dir_desc": "南"
+            },
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "37098200",
+                "title": "人民大街/东蔚山路(路口)",
+                "location": {
+                    "lat": 43.81981,
+                    "lng": 125.32573
+                },
+                "_distance": 295.7,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 373.4,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 15,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 1.1,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "2a614d05-57c1-4a9c-8613-b2fdb78dc640",
+    "result": {
+        "location": {
+            "lat": 43.817669,
+            "lng": 125.323574
+        },
+        "address": "吉林省长春市南关区人民大街",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "人民大街",
+            "street_number": "人民大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.859737,
+                    "lng": 125.325233
+                },
+                "_distance": 64,
+                "_dir_desc": "南"
+            },
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "3833996",
+                "title": "人民大街/市府北路(路口)",
+                "location": {
+                    "lat": 43.81831,
+                    "lng": 125.32606
+                },
+                "_distance": 206.3,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 370.7,
+                "_dir_desc": "东北"
+            },
+            "street": {
+                "id": "5783012607957391972",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.859737,
+                    "lng": 125.325233
+                },
+                "_distance": 64,
+                "_dir_desc": "南"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "d0daeb66-6192-49a8-a9eb-ba1bd5158c6a",
+    "result": {
+        "location": {
+            "lat": 43.791447,
+            "lng": 125.302582
+        },
+        "address": "吉林省长春市南关区华明街",
+        "formatted_addresses": {
+            "recommend": "南关区南部家园(华明街东)",
+            "rough": "南关区南部家园(华明街东)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "华明街",
+            "street_number": "华明街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.80093,
+                    "lng": 125.302376
+                },
+                "_distance": 5.8,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "14390434931618099979",
+                "title": "华明街",
+                "location": {
+                    "lat": 43.80093,
+                    "lng": 125.302376
+                },
+                "_distance": 5.8,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "18263784807739947853",
+                "title": "南部家园",
+                "location": {
+                    "lat": 43.790016,
+                    "lng": 125.303856
+                },
+                "_distance": 2.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "285271fd-7eba-489c-90d1-4fb1b970c12d",
+    "result": {
+        "location": {
+            "lat": 43.794761,
+            "lng": 125.291612
+        },
+        "address": "吉林省长春市南关区华信街",
+        "formatted_addresses": {
+            "recommend": "南关区八一·水韵城(华信街西)",
+            "rough": "南关区八一·水韵城(华信街西)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "华信街",
+            "street_number": "华信街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.792465,
+                    "lng": 125.29216
+                },
+                "_distance": 42,
+                "_dir_desc": "西"
+            },
+            "crossroad": {
+                "id": "11131583",
+                "title": "金宇大路/前进大街(路口)",
+                "location": {
+                    "lat": 43.79649,
+                    "lng": 125.29511
+                },
+                "_distance": 334.7,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "12275978492862390583",
+                "title": "华信街",
+                "location": {
+                    "lat": 43.792465,
+                    "lng": 125.29216
+                },
+                "_distance": 42,
+                "_dir_desc": "西"
+            },
+            "landmark_l2": {
+                "id": "11224192963145457411",
+                "title": "八一·水韵城",
+                "location": {
+                    "lat": 43.793239,
+                    "lng": 125.291341
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "0da6b446-cb1a-4403-b4e8-57c849b64c0f",
+    "result": {
+        "location": {
+            "lat": 43.816956,
+            "lng": 125.320512
+        },
+        "address": "吉林省长春市南关区政兴路",
+        "formatted_addresses": {
+            "recommend": "南关区长春市政务服务中心南(长春市人民政府西)",
+            "rough": "南关区长春市政务服务中心南(长春市人民政府西)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "政兴路",
+            "street_number": "政兴路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 16.3,
+                "_dir_desc": "北"
+            },
+            "crossroad": {
+                "id": "3833992",
+                "title": "华新街/政兴路(路口)",
+                "location": {
+                    "lat": 43.817,
+                    "lng": 125.3182
+                },
+                "_distance": 180.1,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 195.3,
+                "_dir_desc": "北"
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 16.3,
+                "_dir_desc": "北"
+            },
+            "landmark_l1": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 109.1,
+                "_dir_desc": "西"
+            },
+            "landmark_l2": {
+                "id": "7335086483700552544",
+                "title": "长春市政务服务中心",
+                "location": {
+                    "lat": 43.817695,
+                    "lng": 125.320198
+                },
+                "_distance": 86,
+                "_dir_desc": "南"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "47e49639-816e-428d-94af-81bf98420e43",
+    "result": {
+        "location": {
+            "lat": 43.816205,
+            "lng": 125.32361
+        },
+        "address": "吉林省长春市南关区人民大街10111号",
+        "formatted_addresses": {
+            "recommend": "长春市人民政府",
+            "rough": "长春市人民政府"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "人民大街",
+            "street_number": "人民大街10111号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "business_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "194434258240570731",
+                "title": "人民大街",
+                "location": {
+                    "lat": 43.861202,
+                    "lng": 125.327716
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "3833996",
+                "title": "人民大街/市府北路(路口)",
+                "location": {
+                    "lat": 43.81831,
+                    "lng": 125.32606
+                },
+                "_distance": 300.2,
+                "_dir_desc": "西南"
+            },
+            "town": {
+                "id": "220102014",
+                "title": "明珠街道",
+                "location": {
+                    "lat": 43.824357,
+                    "lng": 125.314824
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "water": {
+                "id": "3901873611541628169",
+                "title": "友谊湖",
+                "location": {
+                    "lat": 43.8152,
+                    "lng": 125.32047
+                },
+                "_distance": 275.6,
+                "_dir_desc": "东北"
+            },
+            "street_number": {
+                "id": "6565525081105849724080",
+                "title": "人民大街10111号",
+                "location": {
+                    "lat": 43.81636,
+                    "lng": 125.32362
+                },
+                "_distance": 17.3
+            },
+            "street": {
+                "id": "5833681954752840480",
+                "title": "政兴路",
+                "location": {
+                    "lat": 43.817043,
+                    "lng": 125.320015
+                },
+                "_distance": 142.9,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "15310371625686467296",
+                "title": "长春市人民政府",
+                "location": {
+                    "lat": 43.817003,
+                    "lng": 125.323629
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}

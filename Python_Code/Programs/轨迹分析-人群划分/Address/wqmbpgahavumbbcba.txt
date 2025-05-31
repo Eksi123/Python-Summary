@@ -1,0 +1,757 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "0167d859-012d-43c0-b993-547b28786c37",
+    "result": {
+        "location": {
+            "lat": 41.6936,
+            "lng": 123.439693
+        },
+        "address": "辽宁省沈阳市浑南区白塔三街",
+        "formatted_addresses": {
+            "recommend": "浑南区理想新城(白塔三街东150米)",
+            "rough": "浑南区理想新城(白塔三街东150米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区",
+            "street": "白塔三街",
+            "street_number": "白塔三街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210112",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,浑南区",
+            "location": {
+                "lat": 41.714729,
+                "lng": 123.449597
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 41.690243,
+                    "lng": 123.437805
+                },
+                "_distance": 147.1,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "72777145",
+                "title": "白塔河路/白塔三街(路口)",
+                "location": {
+                    "lat": 41.69634,
+                    "lng": 123.43788
+                },
+                "_distance": 334.3,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "210112008",
+                "title": "白塔街道",
+                "location": {
+                    "lat": 41.6793,
+                    "lng": 123.425964
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "12699360716166484392",
+                "title": "白塔三街",
+                "location": {
+                    "lat": 41.690243,
+                    "lng": 123.437805
+                },
+                "_distance": 147.1,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "6258318964501677083",
+                "title": "理想新城",
+                "location": {
+                    "lat": 41.693481,
+                    "lng": 123.438163
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "271f1672-3da5-4f01-8310-77ec24423d65",
+    "result": {
+        "location": {
+            "lat": 41.687201,
+            "lng": 123.426817
+        },
+        "address": "辽宁省沈阳市浑南区塔东路9-41号4门",
+        "formatted_addresses": {
+            "recommend": "浑南区百荷湾(白塔街东50米)",
+            "rough": "浑南区百荷湾(白塔街东50米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区",
+            "street": "塔东路",
+            "street_number": "塔东路9-41号4门"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210112",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,浑南区",
+            "location": {
+                "lat": 41.714729,
+                "lng": 123.449597
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4636337",
+                "title": "高深路/白塔街(路口)",
+                "location": {
+                    "lat": 41.68895,
+                    "lng": 123.42624
+                },
+                "_distance": 194.8,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "210112008",
+                "title": "白塔街道",
+                "location": {
+                    "lat": 41.6793,
+                    "lng": 123.425964
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626343237225796032487920",
+                "title": "塔东路9-41号4门",
+                "location": {
+                    "lat": 41.687261,
+                    "lng": 123.426257
+                },
+                "_distance": 46.9,
+                "_dir_desc": "东"
+            },
+            "street": {
+                "id": "10661459408521804587",
+                "title": "白塔街",
+                "location": {
+                    "lat": 41.681548,
+                    "lng": 123.425569
+                },
+                "_distance": 59.8,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "5244700188258858493",
+                "title": "百荷湾",
+                "location": {
+                    "lat": 41.686679,
+                    "lng": 123.428395
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "f3d34e96-8e19-4f38-9913-dc445dd285e3",
+    "result": {
+        "location": {
+            "lat": 41.744056,
+            "lng": 123.393851
+        },
+        "address": "辽宁省沈阳市和平区和锦街35号",
+        "formatted_addresses": {
+            "recommend": "沈阳市南昌中学(长白岛校区)",
+            "rough": "沈阳市南昌中学(长白岛校区)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "和平区",
+            "street": "和锦街",
+            "street_number": "和锦街35号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210102",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,和平区",
+            "location": {
+                "lat": 41.789766,
+                "lng": 123.420401
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "和平区"
+        },
+        "address_reference": {
+            "business_area": {
+                "id": "143266710374829419",
+                "title": "长白",
+                "location": {
+                    "lat": 41.7418,
+                    "lng": 123.407
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "143266710374829419",
+                "title": "长白",
+                "location": {
+                    "lat": 41.7418,
+                    "lng": 123.407
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "4636264",
+                "title": "长白二街/宝岛路(路口)",
+                "location": {
+                    "lat": 41.74391,
+                    "lng": 123.39064
+                },
+                "_distance": 261.4,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "210102021",
+                "title": "长白街道",
+                "location": {
+                    "lat": 41.732871,
+                    "lng": 123.401902
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626343246625381124625680",
+                "title": "和锦街35号",
+                "location": {
+                    "lat": 41.74378,
+                    "lng": 123.39414
+                },
+                "_distance": 39,
+                "_dir_desc": "西北"
+            },
+            "street": {
+                "id": "8640437150000592689",
+                "title": "和锦街",
+                "location": {
+                    "lat": 41.743732,
+                    "lng": 123.393982
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "10399851487692236057",
+                "title": "沈阳市南昌中学(长白岛校区)",
+                "location": {
+                    "lat": 41.744203,
+                    "lng": 123.395438
+                },
+                "_distance": 6.4,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "9149d1ab-b38a-448d-b111-c47c46458691",
+    "result": {
+        "location": {
+            "lat": 41.703746,
+            "lng": 123.464054
+        },
+        "address": "辽宁省沈阳市浑南区双深路11号",
+        "formatted_addresses": {
+            "recommend": "浑南区泰奕夏园南50米(双深路)",
+            "rough": "浑南区泰奕夏园南50米(双深路)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区",
+            "street": "双深路",
+            "street_number": "双深路11号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210112",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,浑南区",
+            "location": {
+                "lat": 41.714729,
+                "lng": 123.449597
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "75112997",
+                "title": "沈中大街/双深路(路口)",
+                "location": {
+                    "lat": 41.70243,
+                    "lng": 123.46674
+                },
+                "_distance": 261.2,
+                "_dir_desc": "西北"
+            },
+            "town": {
+                "id": "210112008",
+                "title": "白塔街道",
+                "location": {
+                    "lat": 41.6793,
+                    "lng": 123.425964
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626343514717908822853640",
+                "title": "双深路11号",
+                "location": {
+                    "lat": 41.70386,
+                    "lng": 123.46359
+                },
+                "_distance": 40.6,
+                "_dir_desc": "东"
+            },
+            "street": {
+                "id": "17734141141685232402",
+                "title": "双深路",
+                "location": {
+                    "lat": 41.703236,
+                    "lng": 123.469879
+                },
+                "_distance": 4.7
+            },
+            "landmark_l2": {
+                "id": "13303644256038425897",
+                "title": "泰奕夏园",
+                "location": {
+                    "lat": 41.704895,
+                    "lng": 123.463175
+                },
+                "_distance": 55.4,
+                "_dir_desc": "南"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "af6e85f9-864d-407e-ab04-c072560698c6",
+    "result": {
+        "location": {
+            "lat": 41.6936,
+            "lng": 123.439693
+        },
+        "address": "辽宁省沈阳市浑南区白塔三街",
+        "formatted_addresses": {
+            "recommend": "浑南区理想新城(白塔三街东150米)",
+            "rough": "浑南区理想新城(白塔三街东150米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区",
+            "street": "白塔三街",
+            "street_number": "白塔三街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210112",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,浑南区",
+            "location": {
+                "lat": 41.714729,
+                "lng": 123.449597
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 41.690243,
+                    "lng": 123.437805
+                },
+                "_distance": 147.1,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "72777145",
+                "title": "白塔河路/白塔三街(路口)",
+                "location": {
+                    "lat": 41.69634,
+                    "lng": 123.43788
+                },
+                "_distance": 334.3,
+                "_dir_desc": "东南"
+            },
+            "town": {
+                "id": "210112008",
+                "title": "白塔街道",
+                "location": {
+                    "lat": 41.6793,
+                    "lng": 123.425964
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "12699360716166484392",
+                "title": "白塔三街",
+                "location": {
+                    "lat": 41.690243,
+                    "lng": 123.437805
+                },
+                "_distance": 147.1,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "6258318964501677083",
+                "title": "理想新城",
+                "location": {
+                    "lat": 41.693481,
+                    "lng": 123.438163
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "27201fc4-ceb3-47c3-b76d-7edfbc4df7ba",
+    "result": {
+        "location": {
+            "lat": 41.687201,
+            "lng": 123.426817
+        },
+        "address": "辽宁省沈阳市浑南区塔东路9-41号4门",
+        "formatted_addresses": {
+            "recommend": "浑南区百荷湾(白塔街东50米)",
+            "rough": "浑南区百荷湾(白塔街东50米)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区",
+            "street": "塔东路",
+            "street_number": "塔东路9-41号4门"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210112",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,浑南区",
+            "location": {
+                "lat": 41.714729,
+                "lng": 123.449597
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "4636337",
+                "title": "高深路/白塔街(路口)",
+                "location": {
+                    "lat": 41.68895,
+                    "lng": 123.42624
+                },
+                "_distance": 194.8,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "210112008",
+                "title": "白塔街道",
+                "location": {
+                    "lat": 41.6793,
+                    "lng": 123.425964
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626343237225796032487920",
+                "title": "塔东路9-41号4门",
+                "location": {
+                    "lat": 41.687261,
+                    "lng": 123.426257
+                },
+                "_distance": 46.9,
+                "_dir_desc": "东"
+            },
+            "street": {
+                "id": "10661459408521804587",
+                "title": "白塔街",
+                "location": {
+                    "lat": 41.681548,
+                    "lng": 123.425569
+                },
+                "_distance": 59.8,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "5244700188258858493",
+                "title": "百荷湾",
+                "location": {
+                    "lat": 41.686679,
+                    "lng": 123.428395
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "c2c58cf1-d649-418d-b871-d61eabcb8319",
+    "result": {
+        "location": {
+            "lat": 41.744056,
+            "lng": 123.393851
+        },
+        "address": "辽宁省沈阳市和平区和锦街35号",
+        "formatted_addresses": {
+            "recommend": "沈阳市南昌中学(长白岛校区)",
+            "rough": "沈阳市南昌中学(长白岛校区)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "和平区",
+            "street": "和锦街",
+            "street_number": "和锦街35号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210102",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,和平区",
+            "location": {
+                "lat": 41.789766,
+                "lng": 123.420401
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "和平区"
+        },
+        "address_reference": {
+            "business_area": {
+                "id": "143266710374829419",
+                "title": "长白",
+                "location": {
+                    "lat": 41.7418,
+                    "lng": 123.407
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "famous_area": {
+                "id": "143266710374829419",
+                "title": "长白",
+                "location": {
+                    "lat": 41.7418,
+                    "lng": 123.407
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "crossroad": {
+                "id": "4636264",
+                "title": "长白二街/宝岛路(路口)",
+                "location": {
+                    "lat": 41.74391,
+                    "lng": 123.39064
+                },
+                "_distance": 261.4,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "210102021",
+                "title": "长白街道",
+                "location": {
+                    "lat": 41.732871,
+                    "lng": 123.401902
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626343246625381124625680",
+                "title": "和锦街35号",
+                "location": {
+                    "lat": 41.74378,
+                    "lng": 123.39414
+                },
+                "_distance": 39,
+                "_dir_desc": "西北"
+            },
+            "street": {
+                "id": "8640437150000592689",
+                "title": "和锦街",
+                "location": {
+                    "lat": 41.743732,
+                    "lng": 123.393982
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "10399851487692236057",
+                "title": "沈阳市南昌中学(长白岛校区)",
+                "location": {
+                    "lat": 41.744203,
+                    "lng": 123.395438
+                },
+                "_distance": 6.4,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "30d6d5ec-fb89-4140-b980-732c09699a0e",
+    "result": {
+        "location": {
+            "lat": 41.703746,
+            "lng": 123.464054
+        },
+        "address": "辽宁省沈阳市浑南区双深路11号",
+        "formatted_addresses": {
+            "recommend": "浑南区泰奕夏园南50米(双深路)",
+            "rough": "浑南区泰奕夏园南50米(双深路)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区",
+            "street": "双深路",
+            "street_number": "双深路11号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "210112",
+            "phone_area_code": "024",
+            "city_code": "156210100",
+            "name": "中国,辽宁省,沈阳市,浑南区",
+            "location": {
+                "lat": 41.714729,
+                "lng": 123.449597
+            },
+            "nation": "中国",
+            "province": "辽宁省",
+            "city": "沈阳市",
+            "district": "浑南区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "75112997",
+                "title": "沈中大街/双深路(路口)",
+                "location": {
+                    "lat": 41.70243,
+                    "lng": 123.46674
+                },
+                "_distance": 261.2,
+                "_dir_desc": "西北"
+            },
+            "town": {
+                "id": "210112008",
+                "title": "白塔街道",
+                "location": {
+                    "lat": 41.6793,
+                    "lng": 123.425964
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "626343514717908822853640",
+                "title": "双深路11号",
+                "location": {
+                    "lat": 41.70386,
+                    "lng": 123.46359
+                },
+                "_distance": 40.6,
+                "_dir_desc": "东"
+            },
+            "street": {
+                "id": "17734141141685232402",
+                "title": "双深路",
+                "location": {
+                    "lat": 41.703236,
+                    "lng": 123.469879
+                },
+                "_distance": 4.7
+            },
+            "landmark_l2": {
+                "id": "13303644256038425897",
+                "title": "泰奕夏园",
+                "location": {
+                    "lat": 41.704895,
+                    "lng": 123.463175
+                },
+                "_distance": 55.4,
+                "_dir_desc": "南"
+            }
+        }
+    }
+}

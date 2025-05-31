@@ -1,0 +1,919 @@
+{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "f5cdc762-8294-419c-84f7-25ffd291623a",
+    "result": {
+        "location": {
+            "lat": 43.801408,
+            "lng": 125.361983
+        },
+        "address": "吉林省长春市南关区和美路",
+        "formatted_addresses": {
+            "recommend": "南关区南溪虹著(和美路北)",
+            "rough": "南关区南溪虹著(和美路北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "和美路",
+            "street_number": "和美路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.802773,
+                    "lng": 125.36525
+                },
+                "_distance": 5.8,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "17087468925678372458",
+                "title": "和美路",
+                "location": {
+                    "lat": 43.802773,
+                    "lng": 125.36525
+                },
+                "_distance": 5.8,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "3537056840329494706",
+                "title": "南溪虹著",
+                "location": {
+                    "lat": 43.803237,
+                    "lng": 125.359572
+                },
+                "_distance": 16.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "589d8103-b453-450b-ad06-97e2fd7e415e",
+    "result": {
+        "location": {
+            "lat": 43.780054,
+            "lng": 125.360798
+        },
+        "address": "吉林省长春市南关区天青路",
+        "formatted_addresses": {
+            "recommend": "南关区大众理想城市西100米(天青路西)",
+            "rough": "南关区大众理想城市西100米(天青路西)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "天青路",
+            "street_number": "天青路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.77774,
+                    "lng": 125.378403
+                },
+                "_distance": 490.8,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "13651444631171878026",
+                "title": "天青路",
+                "location": {
+                    "lat": 43.77774,
+                    "lng": 125.378403
+                },
+                "_distance": 490.8,
+                "_dir_desc": "西"
+            },
+            "landmark_l2": {
+                "id": "18165393600850032348",
+                "title": "大众理想城市",
+                "location": {
+                    "lat": 43.780377,
+                    "lng": 125.36214
+                },
+                "_distance": 113.6,
+                "_dir_desc": "西"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "626a79be-462a-4ef8-9f75-6412c6bf054a",
+    "result": {
+        "location": {
+            "lat": 43.774514,
+            "lng": 125.42276
+        },
+        "address": "吉林省长春市南关区聚业大街",
+        "formatted_addresses": {
+            "recommend": "南关区启明花园(聚业大街东)",
+            "rough": "南关区启明花园(聚业大街东)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "聚业大街",
+            "street_number": "聚业大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.797523,
+                    "lng": 125.434311
+                },
+                "_distance": 34.4,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "3811582",
+                "title": "聚业大街/柳莺东路(路口)",
+                "location": {
+                    "lat": 43.77586,
+                    "lng": 125.42226
+                },
+                "_distance": 149.5,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220102102",
+                "title": "玉谭镇",
+                "location": {
+                    "lat": 43.783658,
+                    "lng": 125.440776
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "6608185371921881031",
+                "title": "聚业大街",
+                "location": {
+                    "lat": 43.797523,
+                    "lng": 125.434311
+                },
+                "_distance": 34.4,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "207115792003727157",
+                "title": "启明花园",
+                "location": {
+                    "lat": 43.771052,
+                    "lng": 125.423623
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "f7fcee67-0102-4761-b754-f05d61b7bcec",
+    "result": {
+        "location": {
+            "lat": 43.780208,
+            "lng": 125.35988
+        },
+        "address": "吉林省长春市南关区",
+        "formatted_addresses": {
+            "recommend": "南关区幸福乡吴家店",
+            "rough": "南关区幸福乡吴家店"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "",
+            "street_number": ""
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "landmark_l2": {
+                "id": "13994377253203327008",
+                "title": "吴家店",
+                "location": {
+                    "lat": 43.778869,
+                    "lng": 125.357409
+                },
+                "_distance": 248.1,
+                "_dir_desc": "东北"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "a7634f39-4405-4e6b-b380-ac6cac38029e",
+    "result": {
+        "location": {
+            "lat": 43.778482,
+            "lng": 125.359543
+        },
+        "address": "吉林省长春市南关区",
+        "formatted_addresses": {
+            "recommend": "南关区幸福乡吴家店",
+            "rough": "南关区幸福乡吴家店"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "",
+            "street_number": ""
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "landmark_l2": {
+                "id": "13994377253203327008",
+                "title": "吴家店",
+                "location": {
+                    "lat": 43.778869,
+                    "lng": 125.357409
+                },
+                "_distance": 176.7,
+                "_dir_desc": "东"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "fc52902d-0a18-4f55-a42c-454712d0ddc3",
+    "result": {
+        "location": {
+            "lat": 43.775743,
+            "lng": 125.423603
+        },
+        "address": "吉林省长春市南关区柳莺东路2116号",
+        "formatted_addresses": {
+            "recommend": "南关区玉谭镇柳莺东路(启明花园2期)",
+            "rough": "南关区玉谭镇柳莺东路(启明花园2期)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "柳莺东路",
+            "street_number": "柳莺东路2116号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3811582",
+                "title": "聚业大街/柳莺东路(路口)",
+                "location": {
+                    "lat": 43.77586,
+                    "lng": 125.42226
+                },
+                "_distance": 103.1,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102102",
+                "title": "玉谭镇",
+                "location": {
+                    "lat": 43.783658,
+                    "lng": 125.440776
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "65655313960048325018380",
+                "title": "柳莺东路2116号",
+                "location": {
+                    "lat": 43.77551,
+                    "lng": 125.42357
+                },
+                "_distance": 26,
+                "_dir_desc": "北"
+            },
+            "street": {
+                "id": "5078823762991039335",
+                "title": "柳莺东路",
+                "location": {
+                    "lat": 43.775646,
+                    "lng": 125.436157
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "9710537287280928552",
+                "title": "启明花园2期",
+                "location": {
+                    "lat": 43.772689,
+                    "lng": 125.423612
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "3a17430a-8252-4496-833f-158c317775d9",
+    "result": {
+        "location": {
+            "lat": 43.801408,
+            "lng": 125.361983
+        },
+        "address": "吉林省长春市南关区和美路",
+        "formatted_addresses": {
+            "recommend": "南关区南溪虹著(和美路北)",
+            "rough": "南关区南溪虹著(和美路北)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "和美路",
+            "street_number": "和美路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.802773,
+                    "lng": 125.36525
+                },
+                "_distance": 5.8,
+                "_dir_desc": "北"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "17087468925678372458",
+                "title": "和美路",
+                "location": {
+                    "lat": 43.802773,
+                    "lng": 125.36525
+                },
+                "_distance": 5.8,
+                "_dir_desc": "北"
+            },
+            "landmark_l2": {
+                "id": "3537056840329494706",
+                "title": "南溪虹著",
+                "location": {
+                    "lat": 43.803237,
+                    "lng": 125.359572
+                },
+                "_distance": 16.5,
+                "_dir_desc": ""
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "a31c5695-3e09-41dc-809b-6f494fbe840c",
+    "result": {
+        "location": {
+            "lat": 43.780054,
+            "lng": 125.360798
+        },
+        "address": "吉林省长春市南关区天青路",
+        "formatted_addresses": {
+            "recommend": "南关区大众理想城市西100米(天青路西)",
+            "rough": "南关区大众理想城市西100米(天青路西)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "天青路",
+            "street_number": "天青路"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.77774,
+                    "lng": 125.378403
+                },
+                "_distance": 490.8,
+                "_dir_desc": "西"
+            },
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "13651444631171878026",
+                "title": "天青路",
+                "location": {
+                    "lat": 43.77774,
+                    "lng": 125.378403
+                },
+                "_distance": 490.8,
+                "_dir_desc": "西"
+            },
+            "landmark_l2": {
+                "id": "18165393600850032348",
+                "title": "大众理想城市",
+                "location": {
+                    "lat": 43.780377,
+                    "lng": 125.36214
+                },
+                "_distance": 113.6,
+                "_dir_desc": "西"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "34ca393c-b2e0-41bd-b926-15dc4c59b186",
+    "result": {
+        "location": {
+            "lat": 43.774514,
+            "lng": 125.42276
+        },
+        "address": "吉林省长春市南关区聚业大街",
+        "formatted_addresses": {
+            "recommend": "南关区启明花园(聚业大街东)",
+            "rough": "南关区启明花园(聚业大街东)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "聚业大街",
+            "street_number": "聚业大街"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "street_number": {
+                "id": "",
+                "title": "",
+                "location": {
+                    "lat": 43.797523,
+                    "lng": 125.434311
+                },
+                "_distance": 34.4,
+                "_dir_desc": "东"
+            },
+            "crossroad": {
+                "id": "3811582",
+                "title": "聚业大街/柳莺东路(路口)",
+                "location": {
+                    "lat": 43.77586,
+                    "lng": 125.42226
+                },
+                "_distance": 149.5,
+                "_dir_desc": "南"
+            },
+            "town": {
+                "id": "220102102",
+                "title": "玉谭镇",
+                "location": {
+                    "lat": 43.783658,
+                    "lng": 125.440776
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street": {
+                "id": "6608185371921881031",
+                "title": "聚业大街",
+                "location": {
+                    "lat": 43.797523,
+                    "lng": 125.434311
+                },
+                "_distance": 34.4,
+                "_dir_desc": "东"
+            },
+            "landmark_l2": {
+                "id": "207115792003727157",
+                "title": "启明花园",
+                "location": {
+                    "lat": 43.771052,
+                    "lng": 125.423623
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "97edd42f-0778-422c-b06d-e9a655e128fb",
+    "result": {
+        "location": {
+            "lat": 43.780208,
+            "lng": 125.35988
+        },
+        "address": "吉林省长春市南关区",
+        "formatted_addresses": {
+            "recommend": "南关区幸福乡吴家店",
+            "rough": "南关区幸福乡吴家店"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "",
+            "street_number": ""
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "landmark_l2": {
+                "id": "13994377253203327008",
+                "title": "吴家店",
+                "location": {
+                    "lat": 43.778869,
+                    "lng": 125.357409
+                },
+                "_distance": 248.1,
+                "_dir_desc": "东北"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "def2e751-226e-4908-8eac-e9b16ca03d42",
+    "result": {
+        "location": {
+            "lat": 43.778482,
+            "lng": 125.359543
+        },
+        "address": "吉林省长春市南关区",
+        "formatted_addresses": {
+            "recommend": "南关区幸福乡吴家店",
+            "rough": "南关区幸福乡吴家店"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "",
+            "street_number": ""
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "town": {
+                "id": "220102200",
+                "title": "幸福乡",
+                "location": {
+                    "lat": 43.788839,
+                    "lng": 125.308729
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "landmark_l2": {
+                "id": "13994377253203327008",
+                "title": "吴家店",
+                "location": {
+                    "lat": 43.778869,
+                    "lng": 125.357409
+                },
+                "_distance": 176.7,
+                "_dir_desc": "东"
+            }
+        }
+    }
+}{
+    "status": 0,
+    "message": "query ok",
+    "request_id": "94803eef-3f53-4fdb-9e96-b704e6222f32",
+    "result": {
+        "location": {
+            "lat": 43.775743,
+            "lng": 125.423603
+        },
+        "address": "吉林省长春市南关区柳莺东路2116号",
+        "formatted_addresses": {
+            "recommend": "南关区玉谭镇柳莺东路(启明花园2期)",
+            "rough": "南关区玉谭镇柳莺东路(启明花园2期)"
+        },
+        "address_component": {
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区",
+            "street": "柳莺东路",
+            "street_number": "柳莺东路2116号"
+        },
+        "ad_info": {
+            "nation_code": "156",
+            "adcode": "220102",
+            "phone_area_code": "0431",
+            "city_code": "156220100",
+            "name": "中国,吉林省,长春市,南关区",
+            "location": {
+                "lat": 43.86382,
+                "lng": 125.350341
+            },
+            "nation": "中国",
+            "province": "吉林省",
+            "city": "长春市",
+            "district": "南关区"
+        },
+        "address_reference": {
+            "crossroad": {
+                "id": "3811582",
+                "title": "聚业大街/柳莺东路(路口)",
+                "location": {
+                    "lat": 43.77586,
+                    "lng": 125.42226
+                },
+                "_distance": 103.1,
+                "_dir_desc": "东"
+            },
+            "town": {
+                "id": "220102102",
+                "title": "玉谭镇",
+                "location": {
+                    "lat": 43.783658,
+                    "lng": 125.440776
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            },
+            "street_number": {
+                "id": "65655313960048325018380",
+                "title": "柳莺东路2116号",
+                "location": {
+                    "lat": 43.77551,
+                    "lng": 125.42357
+                },
+                "_distance": 26,
+                "_dir_desc": "北"
+            },
+            "street": {
+                "id": "5078823762991039335",
+                "title": "柳莺东路",
+                "location": {
+                    "lat": 43.775646,
+                    "lng": 125.436157
+                },
+                "_distance": 0
+            },
+            "landmark_l2": {
+                "id": "9710537287280928552",
+                "title": "启明花园2期",
+                "location": {
+                    "lat": 43.772689,
+                    "lng": 125.423612
+                },
+                "_distance": 0,
+                "_dir_desc": "内"
+            }
+        }
+    }
+}

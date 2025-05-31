@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="c96f1c5b-8834-4dd0-8c99-e06d079026b5" name="YQ">
+        <fileTransfer rootFolder="/home/oms_dev_01" accessType="SFTP" host="10.78.1.151" port="22" sshConfigId="51d9c96d-3e10-4789-86bb-2ed623e40449" sshConfig="oms_dev_01@10.78.1.151:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
